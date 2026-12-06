@@ -1,186 +1,186 @@
 [
   {
-    "title": "Читаем данные с мультиметров на языке Python",
-    "summary": "Иногда бывает нужно построить график напряжения, тока, сопротивления или температуры, прочитав показания мультиметра, подключенного к компьютеру. Но штатные приложения для подобног...",
-    "link": "https://habr.com/ru/articles/1113610/?utm_campaign=1113610&utm_source=habrahabr&utm_medium=rss",
+    "title": "Как я хакнул кнопочный телефон от Samsung, превратил его в смартфон, и научил запускать нативный софт на C++",
+    "summary": "Осторожно: Эта статья рассказывает о хардкорном реверс-инжиниринге простым и понятным языком. Если вам надоела ИИ-жвачка и вы скучаете по тому самому Хабру - статья обязательна к п...",
+    "link": "https://habr.com/ru/companies/timeweb/articles/1116230/?utm_campaign=1116230&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Схемотехника",
-    "pubDate": "Sat, 28 Nov 2026 18:22:19 GMT",
+    "pubDate": "Sat, 05 Dec 2026 14:07:24 GMT",
     "lang": "ru"
   },
   {
-    "title": "Neo FreeRunner — оживляем и изучаем схемотехнику единственного настоящего Open‑Source и Open‑Hardware смартфона на Linux",
-    "summary": "Осторожно: Это настоящая технарская статья без нейрослопа и успешного успеха. Если вам интересны хардкорные статьи с ремонтом, разборами схемотехники и железа - материал обязателен...",
-    "link": "https://habr.com/ru/companies/timeweb/articles/1113486/?utm_campaign=1113486&utm_source=habrahabr&utm_medium=rss",
+    "title": "FCC и Nvidia помогают SpaceX запустить орбитальные дата-центры",
+    "summary": "25 ноября FCC одобрила запуск компанией SpaceX 1 000 000 орбитальных дата-центров. Значит ли это, что эра космических ЦОДов наступила?\nВыдача лицензии FCC не означает, что технолог...",
+    "link": "https://habr.com/ru/companies/ruvds/articles/1116010/?utm_campaign=1116010&utm_source=habrahabr&utm_medium=rss",
+    "source": "Habr Железо",
+    "pubDate": "Sat, 05 Dec 2026 11:00:46 GMT",
+    "lang": "ru"
+  },
+  {
+    "title": "Поиск течей в вакуумной системе методом низкоинерционного теплового вакуумметра (ф/в насоса вблизи предельного вакуума)",
+    "summary": "Для кого-то может показаться странным, но значительная часть технологии производства микроэлектронных приборов зависит от правильного использования вакуумного оборудования. К сожал...",
+    "link": "https://habr.com/ru/articles/1116254/?utm_campaign=1116254&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Схемотехника",
-    "pubDate": "Sat, 28 Nov 2026 14:13:11 GMT",
+    "pubDate": "Sat, 05 Dec 2026 10:51:00 GMT",
     "lang": "ru"
   },
   {
-    "title": "Neo FreeRunner — оживляем и изучаем схемотехнику единственного настоящего Open‑Source и Open‑Hardware смартфона на Linux",
-    "summary": "Осторожно: Это настоящая технарская статья без нейрослопа и успешного успеха. Если вам интересны хардкорные статьи с ремонтом, разборами схемотехники и железа - материал обязателен...",
-    "link": "https://habr.com/ru/companies/timeweb/articles/1113486/?utm_campaign=1113486&utm_source=habrahabr&utm_medium=rss",
-    "source": "Habr Железо",
-    "pubDate": "Sat, 28 Nov 2026 14:13:11 GMT",
-    "lang": "ru"
-  },
-  {
-    "title": "Программное обеспечение автоматизированного стенда тренировки и испытаний электровакуумных приборов",
-    "summary": "Нами создана и уже несколько лет эксплуатируется автоматическая система тренировки электровакуумных приборов, построенная по принципу распределённого управления через Ethernet и др...",
-    "link": "https://habr.com/ru/articles/1113542/?utm_campaign=1113542&utm_source=habrahabr&utm_medium=rss",
+    "title": "ЛЕВ — детектор дронов на ESP32-C3: как отличить дрон от Wi‑Fi по одной огибающей",
+    "summary": "Я хочу, чтобы человек над своим подворьем узнавал о приближении дрона первым, а не постфактум. Чтобы дети спокойно играли во дворе, а взрослые успели увести их под крышу. Глаз не в...",
+    "link": "https://habr.com/ru/articles/1116232/?utm_campaign=1116232&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Схемотехника",
-    "pubDate": "Sat, 28 Nov 2026 12:24:37 GMT",
+    "pubDate": "Sat, 05 Dec 2026 08:43:51 GMT",
     "lang": "ru"
   },
   {
-    "title": "Как я превратил загрузку Windows в Linux-терминал и 24-битный UEFI-видеоплеер на голом C",
-    "summary": "Первые секунды после нажатия кнопки питания на ПК обычно выглядят одинаково скучно: статичный логотип материнской платы, короткая чёрная пауза и вращающиеся точки загрузчика Window...",
-    "link": "https://habr.com/ru/articles/1112884/?utm_campaign=1112884&utm_source=habrahabr&utm_medium=rss",
+    "title": "Системы на модуле DART-MX952 и VAR-SMARC-MX952 от Variscite с поддержкой ИИ и 4К-графики",
+    "summary": "Variscite представила две системы на модуле с поддержкой ИИ и 4К-графики. Модули построены на базе процессора NXP i.MX 952 и предлагают разные варианты памяти в зависимости от форм...",
+    "link": "https://kit-e.ru/variscite-dart-mx952-var-smarc-mx952/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Sat, 05 Dec 2026 06:16:15 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "Фотодиоды InGaAs PIN третьего поколения с пониженным темновым током и улучшенным спектральным откликом от Marktech и Optrans",
+    "summary": "Marktech и Optrans представили фотодиоды InGaAs PIN третьего поколения с увеличенной длиной волны отсечки до 2,6 мкм. Изделия отличаются пониженным темновым током и расширенными во...",
+    "link": "https://kit-e.ru/ingaas-pin/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Sat, 05 Dec 2026 03:06:54 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "Переключатели 8500 Series Sealed Miniature Power Toggle Switches от Littelfuse для работы в сложных условиях",
+    "summary": "Littelfuse выпустила серию герметичных миниатюрных силовых переключателей 8500 для применения в сложных условиях. Изделия подходят для морской, военной, аэрокосмической и промышлен...",
+    "link": "https://kit-e.ru/littelfuse-8500-series-switches/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Sat, 05 Dec 2026 03:06:51 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "STMicroelectronics приобретает PICadvanced для расширения возможностей в области кремниевой фотоники",
+    "summary": "STMicroelectronics покупает PICadvanced для усиления своих позиций в сфере кремниевой фотоники и расширения возможностей разработки оптических систем. Сделка должна завершиться к к...",
+    "link": "https://kit-e.ru/stmicroelectronics-acquires-picadvanced/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Sat, 05 Dec 2026 03:06:45 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "Система-на-кристалле Allwinner V883 с пятью ядрами RISC-V и NPU 4 TOPS для промышленного ИИ-видения",
+    "summary": "Allwinner выпустила SoC V883 для промышленного ИИ-видения с пятью ядрами RISC-V, NPU 4 TOPS и поддержкой 4 К-видео. Система подходит для камер, видеорегистраторов и устройств машин...",
+    "link": "https://kit-e.ru/allwinner-v883-soc/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Sat, 05 Dec 2026 03:06:44 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "Реле серии GQ и миниатюрное реле EGL от Excel Cell Electric",
+    "summary": "Excel Cell Electric расширила линейку миниатюрных реле, представив серию GQ для умных домашних устройств и систем HVAC, а также миниатюрное реле EGL на 80 А. Новые продукты отличаю...",
+    "link": "https://kit-e.ru/ece-miniature-relays-gq-egl/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Sat, 05 Dec 2026 03:06:41 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "BBox 5G",
+    "summary": "BBox 5G comprises RF components such as transmit/receive (T/R) switch, power amplifier (PA), low noise amplifier (LNA) and phase shifters as well as TMYTEK‘s standard antenna for 5...",
+    "link": "https://www.microwavejournal.com/articles/46526-bbox-5g",
+    "source": "Microwave Journal",
+    "pubDate": "Fri, 04 Dec 2026 19:33:04 -0500",
+    "lang": "en"
+  },
+  {
+    "title": "Precision RF Filtering Built for Peak Performance",
+    "summary": "Maximize board space with custom compact SMT ceramic filters engineered for ultra-low insertion loss and sharp selectivity. Featuring high-Q designs up to 6 GHz....",
+    "link": "https://www.microwavejournal.com/articles/46525-precision-rf-filtering-built-for-peak-performance",
+    "source": "Microwave Journal",
+    "pubDate": "Fri, 04 Dec 2026 18:41:04 -0500",
+    "lang": "en"
+  },
+  {
+    "title": "ULTRA+ Hybrid Couplers",
+    "summary": "New ULTRA+ Hybrid Couplers offer Higher Performance and Tighter Specifications than your “typical” couplers. They are uniquely designed for systems applications....",
+    "link": "https://www.microwavejournal.com/articles/46524-ultra-hybrid-couplers",
+    "source": "Microwave Journal",
+    "pubDate": "Fri, 04 Dec 2026 18:26:15 -0500",
+    "lang": "en"
+  },
+  {
+    "title": "Directional Coupler:  WMC-2-4-30dB-S",
+    "summary": "Werbel Microwave’s 2–4 GHz directional couplers provide reliable RF signal sampling across a broad frequency range with excellent coupling flatness and low insertion loss....",
+    "link": "https://www.microwavejournal.com/articles/46523-directional-coupler-wmc-2-4-30db-s",
+    "source": "Microwave Journal",
+    "pubDate": "Fri, 04 Dec 2026 17:24:04 -0500",
+    "lang": "en"
+  },
+  {
+    "title": "90° Quadrature Hybrid:  WMQH-0.5-1.0-DI",
+    "summary": "Werbel Microwave's drop-in 90° hybrid couplers combine high isolation, excellent RF performance, and a compact footprint for demanding applications, including power amplifiers, sig...",
+    "link": "https://www.microwavejournal.com/articles/46522-90-quadrature-hybrid-wmqh-05-10-di",
+    "source": "Microwave Journal",
+    "pubDate": "Fri, 04 Dec 2026 17:18:02 -0500",
+    "lang": "en"
+  },
+  {
+    "title": "Релиз Memtest86+ v9.10",
+    "summary": "В начале декабря 2026 года состоялся релиз Memtest86+ 9.10. Исходные коды популярного бесплатного инструмента для проверки оперативной памяти ПК написаны на C и опубликованы на Git...",
+    "link": "https://habr.com/ru/articles/1115754/?utm_campaign=1115754&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Железо",
-    "pubDate": "Fri, 27 Nov 2026 16:57:22 GMT",
+    "pubDate": "Fri, 04 Dec 2026 17:13:55 GMT",
     "lang": "ru"
   },
   {
-    "title": "10 минут в CAD против 3 часов с GPT-6: эксперимент с 3D‑моделированием проставки для вентилятора",
-    "summary": "Недавно мне понадобилась простая пластиковая проставка для крепления вентилятора процессорного кулера. Обычно я бы открыл Tinkercad или другой CAD-редактор, потратил 5–10 минут на...",
-    "link": "https://habr.com/ru/articles/1112948/?utm_campaign=1112948&utm_source=habrahabr&utm_medium=rss",
+    "title": "[Перевод] Бонусная microSD на 1 ТБ оказалась в 30 раз меньше: пентестер разобрал подделку в Linux",
+    "summary": "Карта памяти «SanDisk на 1 ТБ» пришла пентестеру Джейсону Андрессу без доплаты в комплекте с дешёвым MP3-плеером. Linux видит её как 1000 ГиБ, а f3probe за полсекунды находит досту...",
+    "link": "https://habr.com/ru/articles/1116098/?utm_campaign=1116098&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Железо",
-    "pubDate": "Fri, 27 Nov 2026 14:50:30 GMT",
+    "pubDate": "Fri, 04 Dec 2026 16:19:44 GMT",
     "lang": "ru"
   },
   {
-    "title": "Классика 3D‑ускорителей в браузере: разработчик собрал интерактивную галерею из 36 графических демонстраций для GPU",
-    "summary": "Разработчик Арчит Ходе (ник arkits) запустил веб-галерею GPU Demo Gallery, в которой собрал 36 классических демонстрационных программ для видеокарт конца 1990-х и 2000-х годов. Все...",
-    "link": "https://habr.com/ru/companies/selectel/articles/1113062/?utm_campaign=1113062&utm_source=habrahabr&utm_medium=rss",
-    "source": "Habr Железо",
-    "pubDate": "Fri, 27 Nov 2026 14:00:54 GMT",
-    "lang": "ru"
-  },
-  {
-    "title": "GigaEdge KWS: мы обучили колонку отзываться на любое имя",
-    "summary": "Привет, Хабр. Меня зовут Максим, я работаю над User defined spotter решением совместно с моим коллегой Артёмом @artsokol. В этой статье мы хотим поделиться своими мыслями и  опытом...",
-    "link": "https://habr.com/ru/companies/sberbank/articles/1112468/?utm_campaign=1112468&utm_source=habrahabr&utm_medium=rss",
+    "title": "Уроки Милинда",
+    "summary": "Ребятишки мои постепенно отправляются в самостоятельное плавание по настоящей взрослой жизни. И она, конечно, оказывается совсем не такой, как они себе её представляли 😁 Им казало...",
+    "link": "https://habr.com/ru/articles/1116028/?utm_campaign=1116028&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Схемотехника",
-    "pubDate": "Fri, 27 Nov 2026 12:00:44 GMT",
+    "pubDate": "Fri, 04 Dec 2026 14:27:29 GMT",
     "lang": "ru"
   },
   {
-    "title": "Цена на 1688 ещё не итог: из чего складывается стоимость товара в России",
-    "summary": "Покупатель находит на 1688 товар за 12 юаней и сразу переводит цену в рубли. Такой расчёт почти всегда даёт слишком низкую цифру. Между карточкой товара и складом в России есть дос...",
-    "link": "https://kit-e.ru/1688/",
+    "title": "Что такое Machine-Check Architecture и как эта подсистема реализована в современных процессорах",
+    "summary": "Аппаратные ошибки не всегда приводят к немедленному отказу системы. Чтобы по возможности избежать таких отказов, а также предоставить больше информации для диагностики аппаратных о...",
+    "link": "https://habr.com/ru/companies/yadro/articles/1114896/?utm_campaign=1114896&utm_source=habrahabr&utm_medium=rss",
+    "source": "Habr Железо",
+    "pubDate": "Fri, 04 Dec 2026 13:38:42 GMT",
+    "lang": "ru"
+  },
+  {
+    "title": "Silvaco представила EDA-решение PowerVeris для разработки силовых устройств",
+    "summary": "Silvaco выпустила EDA-решение PowerVeris, которое ускоряет разработку силовых устройств на основе кремния, карбида кремния и нитрида галлия, сокращая необходимость в физических ите...",
+    "link": "https://kit-e.ru/silvaco-powerveris-eda/",
     "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 27 Nov 2026 07:42:13 +0000",
+    "pubDate": "Fri, 04 Dec 2026 03:02:32 +0000",
     "lang": "ru"
   },
   {
-    "title": "LDO-регуляторы на GaN-транзисторах: анализ устойчивости контура и моделирование переходных процессов в условиях радиационного воздействия",
-    "summary": "Системы электропитания бортовых космических платформ требуют полупроводниковых приборов, способных стабильно работать при длительном воздействии ионизирующего излучения. В традицио...",
-    "link": "https://kit-e.ru/epc7c023/",
+    "title": "PCIe-карта 6242 Automotive Ethernet от GÖPEL electronic для выполнения пользовательских тестовых функций в FPGA",
+    "summary": "GÖPEL electronic представила PCIe-версию своей платформы 6242 Automotive Ethernet. Устройство позволяет выполнять пользовательские тестовые функции в FPGA, обеспечивая детерминиров...",
+    "link": "https://kit-e.ru/gopel-electronic-6242-pcie-card/",
     "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 27 Nov 2026 03:33:11 +0000",
+    "pubDate": "Fri, 04 Dec 2026 03:02:30 +0000",
     "lang": "ru"
   },
   {
-    "title": "TVS-диоды AK-FB и AK-A от Littelfuse для защиты высоковольтных DC-систем",
-    "summary": "Littelfuse представила серии TVS-диодов AK-FB и AK-A для защиты высоковольтных DC-систем от скачков напряжения. Диоды помогают предотвратить повреждения чувствительных компонентов....",
-    "link": "https://kit-e.ru/littelfuse-tvs-diodes-ak-fb-ak-a/",
+    "title": "Пружинные контактные зонды PTP-2L от Memory Protection Devices для тестирования PCB и ATE",
+    "summary": "Memory Protection Devices выпустила серию пружинных контактных зондов PTP-2L для тестирования PCB и ATE. Зонды отличаются повышенной долговечностью и различными конфигурациями конт...",
+    "link": "https://kit-e.ru/mpd-ptp-2l-contact-probes/",
     "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 27 Nov 2026 03:05:57 +0000",
+    "pubDate": "Fri, 04 Dec 2026 03:02:26 +0000",
     "lang": "ru"
   },
   {
-    "title": "USB-C разъемы промышленного класса от Harwin: семейство из 14 изделий для надежного подключения данных и питания",
-    "summary": "Harwin представила семейство промышленных разъемов USB-C, включающее 14 изделий семи типов. Устройства сертифицированы на 10 000 циклов сочленения и подходят для различных отраслей...",
-    "link": "https://kit-e.ru/harwin-usb-c-connectors/",
+    "title": "Система MOCVD Venus от CHub (CDimension) для нанесения двумерных материалов",
+    "summary": "CDimension запустила подразделение CHub и представила систему MOCVD Venus для нанесения двумерных материалов. Система позволяет масштабировать производство таких материалов для пол...",
+    "link": "https://kit-e.ru/cdimension-chub-venus-mocvd/",
     "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 27 Nov 2026 03:05:54 +0000",
+    "pubDate": "Fri, 04 Dec 2026 03:02:24 +0000",
     "lang": "ru"
-  },
-  {
-    "title": "Реле серии 620 от Pickering Electronics прошли тестирование на частичные разряды",
-    "summary": "Pickering Electronics разработала модифицированное реле серии 620 и проверила его изоляцию с помощью тестирования на частичные разряды. Компания также рассматривает возможность исп...",
-    "link": "https://kit-e.ru/pickering-electronics-series-620-relay/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 27 Nov 2026 03:05:53 +0000",
-    "lang": "ru"
-  },
-  {
-    "title": "Низкочастотный ответвитель CS-10-0.500WWP от MECA Electronics для систем связи и безопасности",
-    "summary": "MECA Electronics разработала низкочастотный ответвитель CS-10-0.500WWP для систем связи и безопасности. Устройство работает в диапазоне от 1 до 1000 МГц и поддерживает входную мощн...",
-    "link": "https://kit-e.ru/meca-cs-10-0500wwp-coupler/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 27 Nov 2026 03:05:51 +0000",
-    "lang": "ru"
-  },
-  {
-    "title": "Полупроводниковый материал с шириной запрещенной зоны более 7 эВ от Cornell University",
-    "summary": "Учёные Cornell University создали полупроводниковый материал с шириной запрещенной зоны более 7 эВ.\nThe post Полупроводниковый материал с шириной запрещенной зоны более 7 эВ от Cor...",
-    "link": "https://kit-e.ru/cornell-semiconductor-7ev/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 27 Nov 2026 03:05:50 +0000",
-    "lang": "ru"
-  },
-  {
-    "title": "Микросхема К1987ПВ025 с цифровой обработкой сигналов от «НЭК Тех» для умных счетчиков",
-    "summary": "Дизайн-центр «НЭК Тех» разработал микросхему К1987ПВ025 для умных счетчиков электроэнергии. Микросхема объединяет АЦП и вычислительное ядро DSP и изготовлена в России.\nThe post Мик...",
-    "link": "https://kit-e.ru/nek-tekh-k1987pv025-microscheme/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Thu, 26 Nov 2026 03:57:07 +0000",
-    "lang": "ru"
-  },
-  {
-    "title": "Winbond расширяет портфолио DRAM: новые 8Gb LPDDR4 (x16), 16Gb LPDDR4 (x32) и 16Gb DDR4",
-    "summary": "Winbond Electronics расширяет линейку DRAM, добавляя модули 8Gb LPDDR4 (x16), 16Gb LPDDR4 (x32) и 16Gb DDR4. Новые продукты позволят компании охватить более широкий спектр требован...",
-    "link": "https://kit-e.ru/winbond-dram-expansion/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Thu, 26 Nov 2026 03:56:54 +0000",
-    "lang": "ru"
-  },
-  {
-    "title": "Таoglas представила эталонную разработку CRPA-антенн для защиты от помех в GNSS-системах",
-    "summary": "Таоглас представила эталонную разработку CRPA-антенн, которая поможет повысить устойчивость GNSS-систем к помехам. Разработка включает антенные элементы и модули, поддерживает неск...",
-    "link": "https://kit-e.ru/taoglas-crpa-gnss-antennas/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Thu, 26 Nov 2026 03:56:51 +0000",
-    "lang": "ru"
-  },
-  {
-    "title": "SoftBank joins MWC Barcelona as a First-Time Show Floor Exhibitor; Joined by AstraZeneca, Cranfield University, HPE and Chery Mobility Iberia",
-    "summary": "MWC27 Barcelona, the world’s largest and most influential connectivity event, has confirmed the first round of speakers, sponsors and exhibitors ahead of its return to Fira Gran Vi...",
-    "link": "https://www.microwavejournal.com/articles/46498-softbank-joins-mwc-barcelona-as-a-first-time-show-floor-exhibitor-joined-by-astrazeneca-cranfield-university-hpe-and-chery-mobility-iberia",
-    "source": "Microwave Journal",
-    "pubDate": "Wed, 25 Nov 2026 14:03:48 -0500",
-    "lang": "en"
-  },
-  {
-    "title": "EMV 2027: Workshop Program Spotlights Defence and Security",
-    "summary": "As electronic systems are becoming increasingly complex and interconnected, the requirements for their electromagnetic compatibility are rising. From 27 to 29 April 2027, the EMV w...",
-    "link": "https://www.microwavejournal.com/articles/46497-emv-2027-workshop-program-spotlights-defence-and-security",
-    "source": "Microwave Journal",
-    "pubDate": "Wed, 25 Nov 2026 13:30:17 -0500",
-    "lang": "en"
-  },
-  {
-    "title": "Aaronia Sets Another World Record at electronica 2026",
-    "summary": "Aaronia AG looks back on a successful trade show appearance at electronica 2026 in Munich. From November 10 to 13, the company presented its latest solutions for measurement, testi...",
-    "link": "https://www.microwavejournal.com/articles/46490-aaronia-sets-another-world-record-at-electronica-2026",
-    "source": "Microwave Journal",
-    "pubDate": "Tue, 24 Nov 2026 09:40:53 -0500",
-    "lang": "en"
-  },
-  {
-    "title": "MECA Develops Low Frequency Coupler",
-    "summary": "MECA Electronics, Inc. has developed a low frequency 10dB coupler that functions in the VHF/UHF bands from 1 to 1000 MHz, operable with input power up to 2 watts....",
-    "link": "https://www.microwavejournal.com/articles/46489-meca-develops-low-frequency-coupler",
-    "source": "Microwave Journal",
-    "pubDate": "Tue, 24 Nov 2026 08:55:32 -0500",
-    "lang": "en"
-  },
-  {
-    "title": "Digital Attenuator, DTA-100M40G-15DB-10BIT",
-    "summary": "DTA-100M40G-15DB-10BIT Is a 10-bit digital 16 dB attenuator with step resolution of 0.015625 dB over the frequency range of 0.1 to 40 GHz....",
-    "link": "https://www.microwavejournal.com/articles/46488-digital-attenuator-dta-100m40g-15db-10bit",
-    "source": "Microwave Journal",
-    "pubDate": "Tue, 24 Nov 2026 07:30:04 -0500",
-    "lang": "en"
   }
 ]
