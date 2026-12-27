@@ -1,186 +1,186 @@
 [
   {
-    "title": "Однобитный ЦАП из SPI-трансивера на STM32",
-    "summary": "В этом тексте я показал как сделать однобитный ЦАП из SPI на STM32.\nЭто полезный трюк, который может кому-нибудь пригодится.\nУ меня есть PCB JZ-F407VET6 c микроконтроллером STM32F4...",
-    "link": "https://habr.com/ru/articles/1122492/?utm_campaign=1122492&utm_source=habrahabr&utm_medium=rss",
+    "title": "Однобитный АЦП из SPI-трансивера на STM32",
+    "summary": "Можно ли на STM32 реализовать ADC через SPI ? \nПричем без использования аппаратного ADC. \nСпойлер: да, при условии, что семплы - однобитные.\nПодробности далее по тексту... \n Читать...",
+    "link": "https://habr.com/ru/articles/1125568/?utm_campaign=1125568&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Схемотехника",
-    "pubDate": "Sat, 19 Dec 2026 21:25:24 GMT",
+    "pubDate": "Sun, 27 Dec 2026 00:28:38 GMT",
     "lang": "ru"
   },
   {
-    "title": "Эталон один, вариантов много",
-    "summary": "Обзор одноплатных компьютеров формата Raspberry Pi 4 в 2027 году\nЭтот обзор о готовых компьютерах размером с Raspberry Pi 4. Точка отсчета — сама Raspberry Pi 4 Model B: каждый уча...",
-    "link": "https://habr.com/ru/articles/1122484/?utm_campaign=1122484&utm_source=habrahabr&utm_medium=rss",
+    "title": "Сравнил Qwen4, Glimmer и Mistral Nano на 17 задачах из своего проекта",
+    "summary": "Я хотел выбрать одну локальную модель для OpenCode. Взял старые задачи из проекта на Go, Vue и PostgreSQL, подготовил копии кода без истории Git и отдал задачи трём моделям. После...",
+    "link": "https://habr.com/ru/articles/1124916/?utm_campaign=1124916&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Железо",
-    "pubDate": "Sat, 19 Dec 2026 20:18:34 GMT",
+    "pubDate": "Sat, 26 Dec 2026 18:44:04 GMT",
     "lang": "ru"
   },
   {
-    "title": "Конец эпохи транспортных средств с ДВС?",
-    "summary": "В интервью Bloomberg в 2012 г. Илону Маску задали вопрос о том, считает ли он китайских автопроизводителей конкурентом Tesla. Маск рассмеялся…\nВ пост собрана информация о развитии...",
-    "link": "https://habr.com/ru/articles/1119164/?utm_campaign=1119164&utm_source=habrahabr&utm_medium=rss",
+    "title": "Как я собрал и запустил Linux на макетной плате",
+    "summary": "Возможно, кто-то из вас, как когда-то и я, задумывался, а можно ли сделать печатную плату в домашних условиях, но с Linux? И как вы могли понять по обложке, это вполне достижимо. (...",
+    "link": "https://habr.com/ru/articles/1122650/?utm_campaign=1122650&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Схемотехника",
-    "pubDate": "Sat, 19 Dec 2026 18:05:34 GMT",
+    "pubDate": "Sat, 26 Dec 2026 08:00:34 GMT",
     "lang": "ru"
   },
   {
-    "title": "Локальный ИИ-сервер на V100. Собирание шишек",
-    "summary": "История сборки домашнего ИИ-сервера на Tesla V100 и кросс-плате SXM2 с NVLink на четыре карты. В ходе поэтапной сборки и использования пришлось столкнуться с множеством проблем, зд...",
-    "link": "https://habr.com/ru/articles/1122430/?utm_campaign=1122430&utm_source=habrahabr&utm_medium=rss",
+    "title": "Хотел подсветить три клавиши на AJAZZ AK980. Закончил в дизассемблере",
+    "summary": "Самый удачный эксперимент с клавиатурой занял 29 мс. За это время я отправил ей два пакета вместо обычных 21 и увидел, как три зелёные клавиши стали синими.\nВообще-то к тому момент...",
+    "link": "https://habr.com/ru/articles/1125380/?utm_campaign=1125380&utm_source=habrahabr&utm_medium=rss",
+    "source": "Habr Железо",
+    "pubDate": "Sat, 26 Dec 2026 06:59:28 GMT",
+    "lang": "ru"
+  },
+  {
+    "title": "АЦП своими руками: преобразуем напряжение во временной интервал с помощью ПЛИС",
+    "summary": "Была у меня микросхема ПЛИС очень дешёвая, для очень дешёвого устройства. Нужно было измерять напряжения, а у дешёвых ПЛИС, увы нет встроенных АЦП, а закладывать в девайс микросхем...",
+    "link": "https://habr.com/ru/articles/860926/?utm_campaign=860926&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Схемотехника",
-    "pubDate": "Sat, 19 Dec 2026 16:53:33 GMT",
+    "pubDate": "Sat, 26 Dec 2026 04:30:19 GMT",
     "lang": "ru"
   },
   {
-    "title": "Обыкновенное чудо айтрекера",
-    "summary": "Привет, Хабр! Я Иван Бакаидов. Последний раз писал сюда пять лет назад.\nЧто чувствуешь, когда видишь, как пятилетняя кудрявая девочка, полностью расколбашенная гиперкинезами, выбир...",
-    "link": "https://habr.com/ru/articles/1122398/?utm_campaign=1122398&utm_source=habrahabr&utm_medium=rss",
-    "source": "Habr Железо",
-    "pubDate": "Sat, 19 Dec 2026 15:46:15 GMT",
+    "title": "Тетрафторид кремния особой чистоты для выпуска чипов от АО «НИИграфит»",
+    "summary": "АО «НИИграфит» завершило третий этап НИР по тетрафториду кремния особой чистоты: выпущена опытная партия 6,2 кг, проведены приемочные испытания с заключениями потребителей, а техно...",
+    "link": "https://kit-e.ru/niigrafit-tetraftorid-kremniya-osoboy-chistoty/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Sat, 26 Dec 2026 03:06:12 +0000",
     "lang": "ru"
   },
   {
-    "title": "Надёжность PS5 проверяют в испытаниях на экстремальные температуры, загрязнение пылью и воздействие сигаретного дыма",
-    "summary": "Sony Interactive Entertainment показала, как испытывает консоли PlayStation 5 на качество и надёжность в производственном комплексе Sony Global Manufacturing & Operations (SGMO) в...",
-    "link": "https://habr.com/ru/articles/1122360/?utm_campaign=1122360&utm_source=habrahabr&utm_medium=rss",
+    "title": "Аналоговый вычислительный чип AX100 для матричных уравнений от Anatrix",
+    "summary": "Компания Anatrix передала в производство топологию аналогового вычислительного чипа AX100. На испытаниях микросхема решила матричное уравнение менее чем за 100 нс. Чип находит отве...",
+    "link": "https://kit-e.ru/anatrix-ax100-analogue-computing-chip/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Sat, 26 Dec 2026 03:06:07 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "Цифровые датчики тока серии SSD с вариантом сборки AEC-Q от Bourns",
+    "summary": "Компания Bourns представила новую версию цифровых датчиков тока серии SSD, собранную из компонентов по стандарту AEC-Q. Вариант сборки из компонентов, соответствующих AEC-Q, доступ...",
+    "link": "https://kit-e.ru/bourns-ssd-datchiki-toka/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Sat, 26 Dec 2026 03:06:05 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "Отладочные платы ALINX Pi на AMD Zynq-7000 с GbE, Wi-Fi и Bluetooth",
+    "summary": "LinuxGizmos 12 декабря 2026 года сообщило о платах ALINX Pi — отладочных платах 100 × 70 мм на системах-на-кристалле AMD Zynq-7000 с двумя ядрами Cortex-A9 и ПЛИС на одном кристалл...",
+    "link": "https://kit-e.ru/alinx-pi-zynq-7000-fpga/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Sat, 26 Dec 2026 03:06:04 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "Поставка 9 ГВт·ч батарейных блоков NeoVolta для проектов накопления энергии SK On",
+    "summary": "Компания NeoVolta Power, дочерняя структура NeoVolta, поставит 9 ГВт·ч батарейных блоков для SK Battery America — американского подразделения SK On. Блоки соберут из пакетных ячеек...",
+    "link": "https://kit-e.ru/neo-volta-9-gwh-packs/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Sat, 26 Dec 2026 03:06:02 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "Почему математически хороший алгоритм бывает сложно перенести в железо? Отвечаем в новых «Битовых масках»",
+    "summary": "Почему математически хороший алгоритм бывает сложно перенести в железо? Как проверить кодек, который должен ошибаться не чаще одного раза на 10¹⁸ бит? Зачем базовым станциям общее...",
+    "link": "https://habr.com/ru/companies/yadro/articles/1125286/?utm_campaign=1125286&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Схемотехника",
-    "pubDate": "Sat, 19 Dec 2026 11:24:49 GMT",
+    "pubDate": "Fri, 25 Dec 2026 15:27:53 GMT",
     "lang": "ru"
   },
   {
-    "title": "Надёжность PS5 проверяют в испытаниях на экстремальные температуры, загрязнение пылью и воздействие сигаретного дыма",
-    "summary": "Sony Interactive Entertainment показала, как испытывает консоли PlayStation 5 на качество и надёжность в производственном комплексе Sony Global Manufacturing & Operations (SGMO) в...",
-    "link": "https://habr.com/ru/articles/1122360/?utm_campaign=1122360&utm_source=habrahabr&utm_medium=rss",
+    "title": "Как руководитель отдела продаж выжимал 182 токена в секунду из RTX 3080 Frankenstein",
+    "summary": "Есть у меня один проект, для которого я постепенно собираю собственную инфраструктуру с автономными AI‑воркерами. Проект достаточно разноплановый: разработка, аналитика, автоматиза...",
+    "link": "https://habr.com/ru/articles/1125082/?utm_campaign=1125082&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Железо",
-    "pubDate": "Sat, 19 Dec 2026 11:24:49 GMT",
+    "pubDate": "Fri, 25 Dec 2026 10:55:09 GMT",
     "lang": "ru"
   },
   {
-    "title": "Plasm с Qwen4 на Radeon 8060S. 95 токенов в секунду? Можно. А зачем?",
-    "summary": "14 декабря 2026 года в Plasm добавили поддержку Strix Halo. У меня как раз такой процессор. Разработчики называют его саморазвивающимся движком инференса. По их задумке, прямо во в...",
-    "link": "https://habr.com/ru/articles/1122336/?utm_campaign=1122336&utm_source=habrahabr&utm_medium=rss",
+    "title": "Разбираем интерфейсы I2C, SPI и UART",
+    "summary": "Хотели «вкатиться» в DIY и программирование микроконтроллеров? В этой статье рассмотрим основы, необходимые для построения простых встраиваемых систем — как подключать датчики и ка...",
+    "link": "https://habr.com/ru/companies/selectel/articles/1123044/?utm_campaign=1123044&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Железо",
-    "pubDate": "Sat, 19 Dec 2026 11:11:16 GMT",
+    "pubDate": "Fri, 25 Dec 2026 08:00:51 GMT",
     "lang": "ru"
   },
   {
-    "title": "2027 Online Summits",
-    "summary": "...",
-    "link": "https://www.microwavejournal.com/articles/46569-2027-online-summits",
+    "title": "Керамический датчик массового расхода газа CGFS для жестких условий эксплуатации от НИЯУ МИФИ",
+    "summary": "Специалисты НИЯУ МИФИ разработали керамический датчик массового расхода газа (CGFS) для жестких условий эксплуатации. Чувствительный элемент прибора выполнен из диоксида циркония с...",
+    "link": "https://kit-e.ru/mifi-cgfs-datchik-rashoda-gaza/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Fri, 25 Dec 2026 03:55:04 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "Отладочная плата FeatherS31[D] с ESP32-S31 в форм-факторе Adafruit Feather от UnexpectedMaker",
+    "summary": "UnexpectedMaker начала производство отладочной платы FeatherS31[D] в форм-факторе Adafruit Feather — по данным CNX Software, единственной платы на системе-на-кристалле ESP32-S31, с...",
+    "link": "https://kit-e.ru/unexpectedmaker-feathers31-esp32-s31-board/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Fri, 25 Dec 2026 03:55:01 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "Портативная система измерения антенн в дальней зоне NanoFarfield от Antenom Antenna Technologies",
+    "summary": "Antenom Antenna Technologies запустила на Crowd Supply портативную систему измерения антенн в дальней зоне NanoFarfield: моторизованная платформа азимутального вращения, радиочасто...",
+    "link": "https://kit-e.ru/antenom-nanofarfield-antenna-measurement/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Fri, 25 Dec 2026 03:54:57 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "Система сбора данных MINTDAQ с частотой дискретизации до 1 МГц от MeasureMint",
+    "summary": "MeasureMint выпустила систему сбора данных MINTDAQ: до 32 аналоговых входных каналов, дискретизация до 1 МГц, входы 0–10 В, токовые петли 4–20 мА, термосопротивления PT100/PT1000 и...",
+    "link": "https://kit-e.ru/measuremint-technologies-mintdaq-daq/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Fri, 25 Dec 2026 03:54:52 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "Отладочная плата Secure IoT S2401 для защищенных встраиваемых систем от Mindgrove",
+    "summary": "Mindgrove выпустила отладочную плату Secure IoT S2401 (MGS2401B144D10) для встраиваемых систем. Новинка построена на базе 64-разрядного микроконтроллера S2401 с архитектурой RISC-V...",
+    "link": "https://kit-e.ru/mindgrove-secure-iot-s2401-board/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Fri, 25 Dec 2026 03:54:51 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "Antenom Aims to Democratize Antenna Measurements with NanoFarfield",
+    "summary": "Antenom Antenna Technologies announces the launch of NanoFarfield, a portable far-field antenna measurement system designed to make antenna radiation pattern measurements more acce...",
+    "link": "https://www.microwavejournal.com/articles/46581-antenom-aims-to-democratize-antenna-measurements-with-nanofarfield",
     "source": "Microwave Journal",
-    "pubDate": "Fri, 18 Dec 2026 16:33:03 -0500",
+    "pubDate": "Thu, 24 Dec 2026 08:58:58 -0500",
     "lang": "en"
   },
   {
-    "title": "Smarter RF Design Starts Here: NEW RF Cascade Calculator +18 GHz GaN Switches",
-    "summary": "ATEK MIDAS and ATEK America are helping engineers tackle RF signal chain design with our NEW RF Cascade Calculator, designed to simplify signal-chain analysis and optimization. Eve...",
-    "link": "https://www.microwavejournal.com/articles/46568-smarter-rf-design-starts-here-new-rf-cascade-calculator-18-ghz-gan-switches",
+    "title": "SP3T Reflective Switch, PMSN-3DR-05-STANDARD-LV",
+    "summary": "PMSN-3DR-05-STANDARD-LV is a 1 to 18 GHz, single pole three throw, reflective switch module featuring 60 dB isolation, 1 W power handling, and fast switching speed of 25 ns (ON), 4...",
+    "link": "https://www.microwavejournal.com/articles/46580-sp3t-reflective-switch-pmsn-3dr-05-standard-lv",
     "source": "Microwave Journal",
-    "pubDate": "Fri, 18 Dec 2026 14:51:49 -0500",
+    "pubDate": "Wed, 23 Dec 2026 14:32:25 -0500",
     "lang": "en"
   },
   {
-    "title": "Keysight Establishes Certification Body to Support EU Cyber Resilience Act Conformity Assessment",
-    "summary": "Keysight Technologies, Inc. (NYSE: KEYS) announced the opening of Keysight Certification Body, an independent certification function based in Delft, Netherlands....",
-    "link": "https://www.microwavejournal.com/articles/46567-keysight-establishes-certification-body-to-support-eu-cyber-resilience-act-conformity-assessment",
+    "title": "Broadband Low Noise Amplifier, PE2-32-218-3R5-8-15-SFF",
+    "summary": "PE2-32-218-3R5-8-15-SFF is a 2 to 18 GHz broadband low noise amplifier with a gain of 32 dB; gain flatness of ±2 dB; noise figure of 3.5 dB; OP1dB of 8 dBm minimum and a Psat of 11...",
+    "link": "https://www.microwavejournal.com/articles/46579-broadband-low-noise-amplifier-pe2-32-218-3r5-8-15-sff",
     "source": "Microwave Journal",
-    "pubDate": "Fri, 18 Dec 2026 14:32:18 -0500",
+    "pubDate": "Wed, 23 Dec 2026 14:28:33 -0500",
     "lang": "en"
   },
   {
-    "title": "The 30th Annual Components for Military and Space Electronics Conference and Exhibition",
-    "summary": "As CMSE celebrates their 30th anniversary, they're excited to announce that CMSE is now part of the IMAPS family!...",
-    "link": "https://www.microwavejournal.com/articles/46566-the-30th-annual-components-for-military-and-space-electronics-conference-and-exhibition",
+    "title": "8 Bit Digital Attenuator, DTA-30M7D2G-60-CD-1",
+    "summary": "DTA-30M7D2G-60-CD-1 is an 8 Bit programmable 60 dB pin diode attenuator with step resolution as low as 0.25 dB over the frequency range of 0.03 to 7.2 GHz....",
+    "link": "https://www.microwavejournal.com/articles/46578-8-bit-digital-attenuator-dta-30m7d2g-60-cd-1",
     "source": "Microwave Journal",
-    "pubDate": "Fri, 18 Dec 2026 12:53:19 -0500",
+    "pubDate": "Wed, 23 Dec 2026 14:24:21 -0500",
     "lang": "en"
   },
   {
-    "title": "Настольная программа в эпоху облаков: когда софт без интернета надёжнее",
-    "summary": "За последние десять лет облачные сервисы стали выбором по умолчанию для автоматизации бизнеса. Веб-интерфейс не нужно устанавливать, его проще обновлять, и он открывается с любого...",
-    "link": "https://kit-e.ru/epoha-oblakov/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 18 Dec 2026 14:12:04 +0000",
-    "lang": "ru"
-  },
-  {
-    "title": "Чипсет управления лазерными излучателями FirePower Octane для LiDAR от Silanna",
-    "summary": "Silanna начала поставки образцов чипсета FirePower Octane для многоканальных LiDAR-массивов: связка восьмиканального драйвера затвора SL2120 и восьмиканального массива GaN-транзист...",
-    "link": "https://kit-e.ru/silanna-firepower-octane-lidar-chipset/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 18 Dec 2026 03:24:57 +0000",
-    "lang": "ru"
-  },
-  {
-    "title": "Твердотельные MEMS-динамики PulseAir и драйвер IVM6320 для очков с ИИ от xMEMS и Cirrus Logic",
-    "summary": "xMEMS и Cirrus Logic объявили о парной работе твердотельных MEMS-динамиков PulseAir и драйвера IVM6320 — микросхемы, которую команда INVENTVM разработала специально под емкостную в...",
-    "link": "https://kit-e.ru/xmems-pulseair-cirrus-logic-ivm6320/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 18 Dec 2026 03:24:55 +0000",
-    "lang": "ru"
-  },
-  {
-    "title": "Техасская фабрика TSMC по технологической норме 2 нм подтверждена инвестицией $22,6 млрд",
-    "summary": "TSMC 17 декабря 2026 года подтвердила инвестицию $22,6 млрд в фабрику передового изготовления полупроводниковых пластин в округе Бразос, Техас, — третью площадку компании в США. Пр...",
-    "link": "https://kit-e.ru/tsmc-texas-fab-2nm-investment/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 18 Dec 2026 03:24:52 +0000",
-    "lang": "ru"
-  },
-  {
-    "title": "CoolGaN Transistor 100 V G5 — GaN-транзистор среднего напряжения на 100 В от Infineon",
-    "summary": "Infineon объявила о выпуске пятого поколения нитрид-галлиевых транзисторов среднего напряжения: CoolGaN Transistor 100 V G5 на 100 В с интегрированным диодом Шоттки. Прибор сочетае...",
-    "link": "https://kit-e.ru/infineon-coolgan-transistor-100v-g5/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 18 Dec 2026 03:24:50 +0000",
-    "lang": "ru"
-  },
-  {
-    "title": "Тонкопленочные чип-резисторы PAL с рассеиванием до 2 Вт в корпусе 1206 от Vishay",
-    "summary": "Vishay начала выпуск тонкопленочных чип-резисторов PAL: рассеивание до 2 Вт в корпусе 1206 на стандартной печатной плате FR4 — уровень, прежде доступный только в корпусе 2512. Диап...",
-    "link": "https://kit-e.ru/vishay-pal-chip-resistor-1206/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 18 Dec 2026 03:24:48 +0000",
-    "lang": "ru"
-  },
-  {
-    "title": "Референс-дизайн EVL101G50FLT — 50-Вт импульсный источник питания для светодиодов от STMicroelectronics",
-    "summary": "Плата EVL101G50FLT объединяет контроллер HVLED101, бездатчиковый GaN-транзистор и планарный трансформатор в импульсном источнике питания светодиодов. Адаптивное переключение при ну...",
-    "link": "https://kit-e.ru/stmicroelectronics-evl101g50flt-led-smps/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 18 Dec 2026 03:24:46 +0000",
-    "lang": "ru"
-  },
-  {
-    "title": "BAE Systems Awarded Quantum Sensing Research Contract from Air Force Research Laboratory",
-    "summary": "BAE Systems' FAST Labs™ research, development and production organization has been awarded a $1.8 million contract from the Air Force Research Laboratory's (AFRL) Information Direc...",
-    "link": "https://www.microwavejournal.com/articles/46565-bae-systems-awarded-quantum-sensing-research-contract-from-air-force-research-laboratory",
+    "title": "Bandpass Filter, 8CL6D9G-200-CD-SFF",
+    "summary": "8CL6D9G-200-CD-SFF is a bandpass filter centered at 6.9 GHz and a nominal bandwidth of 0.2 GHz with an insertion loss of 2 dB....",
+    "link": "https://www.microwavejournal.com/articles/46577-bandpass-filter-8cl6d9g-200-cd-sff",
     "source": "Microwave Journal",
-    "pubDate": "Thu, 17 Dec 2026 16:26:00 -0500",
+    "pubDate": "Wed, 23 Dec 2026 14:19:22 -0500",
     "lang": "en"
-  },
-  {
-    "title": "Археология кода: как восстановить логику системы, от которой не осталось ни документации, ни разработчиков",
-    "summary": "Во многих компаниях работает система, которую никто до конца не понимает. Её написали лет десять назад, авторы давно ушли, а документация либо устарела, либо так и не появилась. Пр...",
-    "link": "https://kit-e.ru/arheologiya-koda/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Thu, 17 Dec 2026 06:22:55 +0000",
-    "lang": "ru"
-  },
-  {
-    "title": "Экранированные силовые дроссели пяти серий SRR-HA автомобильного исполнения от Bourns",
-    "summary": "Bourns расширила линейку экранированных силовых дросселей для автомобильных систем питания пятью сериями семейства SRR-HA — SRR1040HA, SRR1060HA, SRR1280HA, SRR6045HA и SRR7045HA....",
-    "link": "https://kit-e.ru/bourns-srr-ha-power-inductors/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Thu, 17 Dec 2026 03:01:37 +0000",
-    "lang": "ru"
-  },
-  {
-    "title": "Линейные драйверы светодиодов NSL21912/16/24FS с сертификацией функциональной безопасности ASIL B от NOVOSENSE Microelectronics",
-    "summary": "Серия линейных драйверов светодиодов NSL21912/16/24FS компании NOVOSENSE Microelectronics прошла оценку функциональной безопасности по ISO 26262:2018 на соответствие уровню ASIL B;...",
-    "link": "https://kit-e.ru/novosense-nsl21912-led-driver-asil-b/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Thu, 17 Dec 2026 03:01:34 +0000",
-    "lang": "ru"
   }
 ]
