@@ -1,146 +1,154 @@
 [
   {
-    "title": "Однобитный АЦП из SPI-трансивера на STM32",
-    "summary": "Можно ли на STM32 реализовать ADC через SPI ? \nПричем без использования аппаратного ADC. \nСпойлер: да, при условии, что семплы - однобитные.\nПодробности далее по тексту... \n Читать...",
-    "link": "https://habr.com/ru/articles/1125568/?utm_campaign=1125568&utm_source=habrahabr&utm_medium=rss",
-    "source": "Habr Схемотехника",
-    "pubDate": "Sun, 27 Dec 2026 00:28:38 GMT",
-    "lang": "ru"
-  },
-  {
-    "title": "Сравнил Qwen4, Glimmer и Mistral Nano на 17 задачах из своего проекта",
-    "summary": "Я хотел выбрать одну локальную модель для OpenCode. Взял старые задачи из проекта на Go, Vue и PostgreSQL, подготовил копии кода без истории Git и отдал задачи трём моделям. После...",
-    "link": "https://habr.com/ru/articles/1124916/?utm_campaign=1124916&utm_source=habrahabr&utm_medium=rss",
+    "title": "4. От чертежей к первому запуску: собираем прототип иммерсионного охлаждения ПК",
+    "summary": "Привет, Хабр!\nВ прошлой статье одним из требований к конструкции корпуса мы обозначили удобный доступ к комплектующим для сборки и обслуживания ПК.\nПроверить, насколько хорошо мы с...",
+    "link": "https://habr.com/ru/articles/1104500/?utm_campaign=1104500&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Железо",
-    "pubDate": "Sat, 26 Dec 2026 18:44:04 GMT",
+    "pubDate": "Wed, 30 Dec 2026 08:12:20 GMT",
     "lang": "ru"
   },
   {
-    "title": "Как я собрал и запустил Linux на макетной плате",
-    "summary": "Возможно, кто-то из вас, как когда-то и я, задумывался, а можно ли сделать печатную плату в домашних условиях, но с Linux? И как вы могли понять по обложке, это вполне достижимо. (...",
-    "link": "https://habr.com/ru/articles/1122650/?utm_campaign=1122650&utm_source=habrahabr&utm_medium=rss",
-    "source": "Habr Схемотехника",
-    "pubDate": "Sat, 26 Dec 2026 08:00:34 GMT",
-    "lang": "ru"
-  },
-  {
-    "title": "Хотел подсветить три клавиши на AJAZZ AK980. Закончил в дизассемблере",
-    "summary": "Самый удачный эксперимент с клавиатурой занял 29 мс. За это время я отправил ей два пакета вместо обычных 21 и увидел, как три зелёные клавиши стали синими.\nВообще-то к тому момент...",
-    "link": "https://habr.com/ru/articles/1125380/?utm_campaign=1125380&utm_source=habrahabr&utm_medium=rss",
+    "title": "Прикол с B300 — предложение от тракториста",
+    "summary": "B300 сейчас нужен всем, там дофига видеокарточек, и это последний сервер, который влезает в стойки ЦОДов с воздушным охлаждением. Основной поток этого добра сейчас распределён по д...",
+    "link": "https://habr.com/ru/companies/h3llo_cloud/articles/1117392/?utm_campaign=1117392&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Железо",
-    "pubDate": "Sat, 26 Dec 2026 06:59:28 GMT",
+    "pubDate": "Wed, 30 Dec 2026 07:01:29 GMT",
     "lang": "ru"
   },
   {
-    "title": "АЦП своими руками: преобразуем напряжение во временной интервал с помощью ПЛИС",
-    "summary": "Была у меня микросхема ПЛИС очень дешёвая, для очень дешёвого устройства. Нужно было измерять напряжения, а у дешёвых ПЛИС, увы нет встроенных АЦП, а закладывать в девайс микросхем...",
-    "link": "https://habr.com/ru/articles/860926/?utm_campaign=860926&utm_source=habrahabr&utm_medium=rss",
-    "source": "Habr Схемотехника",
-    "pubDate": "Sat, 26 Dec 2026 04:30:19 GMT",
-    "lang": "ru"
-  },
-  {
-    "title": "Тетрафторид кремния особой чистоты для выпуска чипов от АО «НИИграфит»",
-    "summary": "АО «НИИграфит» завершило третий этап НИР по тетрафториду кремния особой чистоты: выпущена опытная партия 6,2 кг, проведены приемочные испытания с заключениями потребителей, а техно...",
-    "link": "https://kit-e.ru/niigrafit-tetraftorid-kremniya-osoboy-chistoty/",
+    "title": "Открытый интерфейс MCP для доступа агентов искусственного интеллекта к документации микроконтроллеров Baikal-U от «Байкал Электроникс»",
+    "summary": "Компания «Байкал Электроникс» открыла на портале документации микроконтроллеров Baikal-U доступ для языковых моделей и ИИ-агентов. Внедренный MCP-сервер по открытому стандарту Mode...",
+    "link": "https://kit-e.ru/baikal-electronics-mcp-server-baikal-u/",
     "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Sat, 26 Dec 2026 03:06:12 +0000",
+    "pubDate": "Wed, 30 Dec 2026 03:43:03 +0000",
     "lang": "ru"
   },
   {
-    "title": "Аналоговый вычислительный чип AX100 для матричных уравнений от Anatrix",
-    "summary": "Компания Anatrix передала в производство топологию аналогового вычислительного чипа AX100. На испытаниях микросхема решила матричное уравнение менее чем за 100 нс. Чип находит отве...",
-    "link": "https://kit-e.ru/anatrix-ax100-analogue-computing-chip/",
+    "title": "Особо чистые газы октафторциклобутан и фторметан для выпуска чипов освоены в России",
+    "summary": "АО «Микрон» из Зеленограда завершил две НИР по освоению особо чистых технологических газов для травления при выпуске чипов: октафторциклобутан защищает стенки канавок и сохраняет в...",
+    "link": "https://kit-e.ru/mikron-osobo-chistye-gazy-chipov/",
     "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Sat, 26 Dec 2026 03:06:07 +0000",
+    "pubDate": "Wed, 30 Dec 2026 03:42:59 +0000",
     "lang": "ru"
   },
   {
-    "title": "Цифровые датчики тока серии SSD с вариантом сборки AEC-Q от Bourns",
-    "summary": "Компания Bourns представила новую версию цифровых датчиков тока серии SSD, собранную из компонентов по стандарту AEC-Q. Вариант сборки из компонентов, соответствующих AEC-Q, доступ...",
-    "link": "https://kit-e.ru/bourns-ssd-datchiki-toka/",
+    "title": "Испытательный центр для сложных полупроводников на кампусе K5 в Сонгдо от Amkor",
+    "summary": "Компания Amkor открыла первую очередь нового центра испытаний передовых полупроводников на кампусе K5 в Сонгдо (Инчхон, Южная Корея). Корпус площадью около 46 200 квадратных метров...",
+    "link": "https://kit-e.ru/amkor-k5-test-facility-songdo/",
     "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Sat, 26 Dec 2026 03:06:05 +0000",
+    "pubDate": "Wed, 30 Dec 2026 03:42:57 +0000",
     "lang": "ru"
   },
   {
-    "title": "Отладочные платы ALINX Pi на AMD Zynq-7000 с GbE, Wi-Fi и Bluetooth",
-    "summary": "LinuxGizmos 12 декабря 2026 года сообщило о платах ALINX Pi — отладочных платах 100 × 70 мм на системах-на-кристалле AMD Zynq-7000 с двумя ядрами Cortex-A9 и ПЛИС на одном кристалл...",
-    "link": "https://kit-e.ru/alinx-pi-zynq-7000-fpga/",
+    "title": "Ключевые пункты формулы GaN-патента Infineon признаны недействительными Федеральным патентным судом Германии",
+    "summary": "Федеральный патентный суд Германии 10 декабря признал недействительными выданные и измененные пункты формулы GaN-патента DE 10 2017 103 054 B4 компании Infineon. На этих пунктах Мю...",
+    "link": "https://kit-e.ru/infineon-gan-patent-claims-invalidated/",
     "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Sat, 26 Dec 2026 03:06:04 +0000",
+    "pubDate": "Wed, 30 Dec 2026 03:42:55 +0000",
     "lang": "ru"
   },
   {
-    "title": "Поставка 9 ГВт·ч батарейных блоков NeoVolta для проектов накопления энергии SK On",
-    "summary": "Компания NeoVolta Power, дочерняя структура NeoVolta, поставит 9 ГВт·ч батарейных блоков для SK Battery America — американского подразделения SK On. Блоки соберут из пакетных ячеек...",
-    "link": "https://kit-e.ru/neo-volta-9-gwh-packs/",
+    "title": "Расширение производства полупроводников Qnity на Тайване за $38 млн",
+    "summary": "Компания Qnity инвестирует $38 млн в покупку готового кампуса в научном парке Синьчжу. Площадка площадью 27 600 кв. м на участке в 20 000 кв. м включает чистые помещения и лаборато...",
+    "link": "https://kit-e.ru/qnity-electronics-taiwan-campus/",
     "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Sat, 26 Dec 2026 03:06:02 +0000",
+    "pubDate": "Wed, 30 Dec 2026 03:39:28 +0000",
     "lang": "ru"
   },
   {
-    "title": "Почему математически хороший алгоритм бывает сложно перенести в железо? Отвечаем в новых «Битовых масках»",
-    "summary": "Почему математически хороший алгоритм бывает сложно перенести в железо? Как проверить кодек, который должен ошибаться не чаще одного раза на 10¹⁸ бит? Зачем базовым станциям общее...",
-    "link": "https://habr.com/ru/companies/yadro/articles/1125286/?utm_campaign=1125286&utm_source=habrahabr&utm_medium=rss",
-    "source": "Habr Схемотехника",
-    "pubDate": "Fri, 25 Dec 2026 15:27:53 GMT",
-    "lang": "ru"
-  },
-  {
-    "title": "Как руководитель отдела продаж выжимал 182 токена в секунду из RTX 3080 Frankenstein",
-    "summary": "Есть у меня один проект, для которого я постепенно собираю собственную инфраструктуру с автономными AI‑воркерами. Проект достаточно разноплановый: разработка, аналитика, автоматиза...",
-    "link": "https://habr.com/ru/articles/1125082/?utm_campaign=1125082&utm_source=habrahabr&utm_medium=rss",
+    "title": "Автономный AI‑комбайн без платных API: две AMD MI50, бот‑архитектор и гибридный стек в проде (Часть 3)",
+    "summary": "В первых двух частях цикла я оживлял пару серверных ускорителей AMD Instinct MI50 16 ГБ: в первой собрал стенд за 32 тысячи рублей и получил базовые 60 ток/с, во второй настроил ра...",
+    "link": "https://habr.com/ru/articles/1126820/?utm_campaign=1126820&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Железо",
-    "pubDate": "Fri, 25 Dec 2026 10:55:09 GMT",
+    "pubDate": "Tue, 29 Dec 2026 19:39:29 GMT",
     "lang": "ru"
   },
   {
-    "title": "Разбираем интерфейсы I2C, SPI и UART",
-    "summary": "Хотели «вкатиться» в DIY и программирование микроконтроллеров? В этой статье рассмотрим основы, необходимые для построения простых встраиваемых систем — как подключать датчики и ка...",
-    "link": "https://habr.com/ru/companies/selectel/articles/1123044/?utm_campaign=1123044&utm_source=habrahabr&utm_medium=rss",
+    "title": "Чем Китай заменяет NVIDIA: обзор новых GPU Moore Threads на примере Kimi, DeepSeek и MiniMax",
+    "summary": "29 декабря китайская Moore Threads представила ускорители для нейросетей: S6000 нужен для обучения моделей, T1000 — для их запуска. Возможности новинок компания показала на популяр...",
+    "link": "https://habr.com/ru/companies/selectel/articles/1126726/?utm_campaign=1126726&utm_source=habrahabr&utm_medium=rss",
     "source": "Habr Железо",
-    "pubDate": "Fri, 25 Dec 2026 08:00:51 GMT",
+    "pubDate": "Tue, 29 Dec 2026 15:00:53 GMT",
     "lang": "ru"
   },
   {
-    "title": "Керамический датчик массового расхода газа CGFS для жестких условий эксплуатации от НИЯУ МИФИ",
-    "summary": "Специалисты НИЯУ МИФИ разработали керамический датчик массового расхода газа (CGFS) для жестких условий эксплуатации. Чувствительный элемент прибора выполнен из диоксида циркония с...",
-    "link": "https://kit-e.ru/mifi-cgfs-datchik-rashoda-gaza/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 25 Dec 2026 03:55:04 +0000",
+    "title": "Из невошедшего в «Made at Intel»",
+    "summary": "С момента выхода книги Made at Intel минуло уже почти три года. Тираж в 2 000 экземпляров практически разошёлся, хотя кое-где ещё можно достать. И я тут задумался на тему второго и...",
+    "link": "https://habr.com/ru/articles/1126692/?utm_campaign=1126692&utm_source=habrahabr&utm_medium=rss",
+    "source": "Habr Схемотехника",
+    "pubDate": "Tue, 29 Dec 2026 12:52:27 GMT",
     "lang": "ru"
   },
   {
-    "title": "Отладочная плата FeatherS31[D] с ESP32-S31 в форм-факторе Adafruit Feather от UnexpectedMaker",
-    "summary": "UnexpectedMaker начала производство отладочной платы FeatherS31[D] в форм-факторе Adafruit Feather — по данным CNX Software, единственной платы на системе-на-кристалле ESP32-S31, с...",
-    "link": "https://kit-e.ru/unexpectedmaker-feathers31-esp32-s31-board/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 25 Dec 2026 03:55:01 +0000",
+    "title": "Стойкое из нестойкого (или как разрабатывать космическую электронику из некосмических ЭРИ)",
+    "summary": "ВСТУПЛЕНИЕ\nЭтот текст предназначен для разработчиков электроники, которые только начинают осваивать разработку радиационно-стойких приборов, в первую очередь – космических. Он напи...",
+    "link": "https://habr.com/ru/articles/1126522/?utm_campaign=1126522&utm_source=habrahabr&utm_medium=rss",
+    "source": "Habr Схемотехника",
+    "pubDate": "Tue, 29 Dec 2026 09:04:43 GMT",
     "lang": "ru"
   },
   {
-    "title": "Портативная система измерения антенн в дальней зоне NanoFarfield от Antenom Antenna Technologies",
-    "summary": "Antenom Antenna Technologies запустила на Crowd Supply портативную систему измерения антенн в дальней зоне NanoFarfield: моторизованная платформа азимутального вращения, радиочасто...",
-    "link": "https://kit-e.ru/antenom-nanofarfield-antenna-measurement/",
-    "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 25 Dec 2026 03:54:57 +0000",
+    "title": "Техник украл микросхемы памяти почти на $130 тысяч с завода SK Hynix в Южной Корее",
+    "summary": "Сотрудника субподрядчика SK Hynix приговорили к 18 месяцам тюремного заключения за кражу микросхем памяти с завода южнокорейской полупроводниковой компании в городе Ичхон. Мужчина...",
+    "link": "https://habr.com/ru/articles/1126476/?utm_campaign=1126476&utm_source=habrahabr&utm_medium=rss",
+    "source": "Habr Схемотехника",
+    "pubDate": "Tue, 29 Dec 2026 08:10:18 GMT",
     "lang": "ru"
   },
   {
-    "title": "Система сбора данных MINTDAQ с частотой дискретизации до 1 МГц от MeasureMint",
-    "summary": "MeasureMint выпустила систему сбора данных MINTDAQ: до 32 аналоговых входных каналов, дискретизация до 1 МГц, входы 0–10 В, токовые петли 4–20 мА, термосопротивления PT100/PT1000 и...",
-    "link": "https://kit-e.ru/measuremint-technologies-mintdaq-daq/",
+    "title": "ИИ-процессор DX-M2 с 80 TOPS и памятью до 96 Гбайт LPDDR5X для роботов и дронов от DEEPX",
+    "summary": "Компания DEEPX завершила передачу топологии процессора DX-M2 в производство в ноябре 2026 года, а поставки образцов заказчикам планирует начать во втором квартале 2027 года. Новый...",
+    "link": "https://kit-e.ru/deepx-dx-m2-ai-processor/",
     "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 25 Dec 2026 03:54:52 +0000",
+    "pubDate": "Tue, 29 Dec 2026 03:39:34 +0000",
     "lang": "ru"
   },
   {
-    "title": "Отладочная плата Secure IoT S2401 для защищенных встраиваемых систем от Mindgrove",
-    "summary": "Mindgrove выпустила отладочную плату Secure IoT S2401 (MGS2401B144D10) для встраиваемых систем. Новинка построена на базе 64-разрядного микроконтроллера S2401 с архитектурой RISC-V...",
-    "link": "https://kit-e.ru/mindgrove-secure-iot-s2401-board/",
+    "title": "Носимый на запястье сигнализатор высокого напряжения KM-HVW-289 от KUSAM-MECO",
+    "summary": "Компания KUSAM-MECO анонсировала KM-HVW-289 — носимый на запястье детектор высокого напряжения, который бесконтактно обнаруживает электрически заряженные тела и предупреждает работ...",
+    "link": "https://kit-e.ru/kusam-meco-km-hvw-289-voltage-alarm/",
     "source": "КиТ (Компоненты и Технологии)",
-    "pubDate": "Fri, 25 Dec 2026 03:54:51 +0000",
+    "pubDate": "Tue, 29 Dec 2026 03:39:32 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "Совместное предприятие по полиимидным материалам для полупроводникового производства от Toray и AEMC",
+    "summary": "Toray и Advanced Echem Materials Company (AEMC) договорились о создании на Тайване совместного предприятия TORAY AEMC по выпуску полиимидных материалов для полупроводникового произ...",
+    "link": "https://kit-e.ru/toray-aemc-polyimide-jv-taiwan/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Tue, 29 Dec 2026 03:39:31 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "Ультрафиолетовый однофотонный лавинный диод на карбиде кремния с частотой темных отсчетов 44 в секунду",
+    "summary": "На конференции IEDM 2026 в Сан-Франциско исследователи Nanjing University и Hefei Laboratory показали карбид-кремниевый ультрафиолетовый однофотонный лавинный диод ALPHA-SPAD: 44 т...",
+    "link": "https://kit-e.ru/nanjing-university-sic-uv-spad/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Tue, 29 Dec 2026 03:39:27 +0000",
+    "lang": "ru"
+  },
+  {
+    "title": "«Гонг» и «Капель». Оживляем блоки контроля дверного проёма лифта",
+    "summary": "Приветствую всех!\nГод назад я уже препарировал блок фотореверса от лифта. Тогда оказалось, что штука эта очень простая и даже немного банальная. Но вот сейчас ко мне в руки попали...",
+    "link": "https://habr.com/ru/companies/timeweb/articles/1124410/?utm_campaign=1124410&utm_source=habrahabr&utm_medium=rss",
+    "source": "Habr Схемотехника",
+    "pubDate": "Mon, 28 Dec 2026 16:05:10 GMT",
+    "lang": "ru"
+  },
+  {
+    "title": "Antenna Research Associates Announces Merger with Cornet Technology to Extend Its Integrated RF Platform from Antenna to Network",
+    "summary": "Antenna Research Associates (“ARA”) announced a merger with Cornet Technology, Inc. (“Cornet”). The merger advances the combined company’s strategy of building a broader, integrate...",
+    "link": "https://www.microwavejournal.com/articles/46582-antenna-research-associates-announces-merger-with-cornet-technology-to-extend-its-integrated-rf-platform-from-antenna-to-network",
+    "source": "Microwave Journal",
+    "pubDate": "Mon, 28 Dec 2026 05:53:16 -0500",
+    "lang": "en"
+  },
+  {
+    "title": "Компактный безвентиляторный POS-терминал RIPAC-1039 на Intel Processor N150 от Avalue",
+    "summary": "Компания Avalue представила RIPAC-1039 — новый компактный безвентиляторный POS-терминал на базе четырехъядерного процессора Intel Processor N150. Устройство оснащено 10,1-дюймовым...",
+    "link": "https://kit-e.ru/avalue-ripac-1039-pos-terminal/",
+    "source": "КиТ (Компоненты и Технологии)",
+    "pubDate": "Mon, 28 Dec 2026 03:58:14 +0000",
     "lang": "ru"
   },
   {
@@ -173,14 +181,6 @@
     "link": "https://www.microwavejournal.com/articles/46578-8-bit-digital-attenuator-dta-30m7d2g-60-cd-1",
     "source": "Microwave Journal",
     "pubDate": "Wed, 23 Dec 2026 14:24:21 -0500",
-    "lang": "en"
-  },
-  {
-    "title": "Bandpass Filter, 8CL6D9G-200-CD-SFF",
-    "summary": "8CL6D9G-200-CD-SFF is a bandpass filter centered at 6.9 GHz and a nominal bandwidth of 0.2 GHz with an insertion loss of 2 dB....",
-    "link": "https://www.microwavejournal.com/articles/46577-bandpass-filter-8cl6d9g-200-cd-sff",
-    "source": "Microwave Journal",
-    "pubDate": "Wed, 23 Dec 2026 14:19:22 -0500",
     "lang": "en"
   }
 ]
