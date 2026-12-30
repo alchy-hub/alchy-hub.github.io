@@ -1,11 +1,11 @@
 /**
  * ALCHY Portal — YouTube Data API v3 Fetcher
  * 
- * Загружает все видео и плейлисты с канала @ALCHY_CHANNAL
+ * Загружает все видео и плейлисты с канала @ALCHY_CHANNEL
  * и сохраняет в src/data/videos.json, series.json, channel.json
  * 
  * Использование:
- *   npx tsx scripts/fetch-videos.ts <YOUR_API_KEY>
+ *   npx tsx scripts/fetch-videos.ts (ключ из YOUTUBE_API_KEY)
  * 
  * Квота: ~10 units на полный цикл (из 10,000 дневных)
  */
@@ -74,8 +74,7 @@ async function ytFetch(endpoint: string, params: Record<string, string>): Promis
 
   const res = await fetch(url.toString());
   if (!res.ok) {
-    const err = await res.text();
-    throw new Error(`YouTube API error (${res.status}): ${err}`);
+    throw new Error(`YouTube API error (${res.status}) — ${endpoint}`);
   }
   quotaUsed++;
   return res.json();
@@ -222,11 +221,15 @@ async function fetchVideoDetails(videoIds: string[]): Promise<YouTubeVideo[]> {
 // ─── Main ────────────────────────────────────────────────
 
 async function main() {
-  apiKey = process.argv[2];
+  apiKey = process.env.YOUTUBE_API_KEY?.trim() || process.argv[2]?.trim();
 
   if (!apiKey || apiKey === 'undefined' || apiKey.startsWith('$') || apiKey.startsWith('%')) {
-    console.warn('⚠️ API ключ не найден или не передан. Пропуск обновления видео.');
-    process.exit(0); // Выходим без ошибки, чтобы не ломать сборку
+    if (process.env.GITHUB_ACTIONS === 'true') {
+      console.error('YOUTUBE_API_KEY отсутствует. Публикация остановлена.');
+      process.exit(1);
+    }
+    console.warn('Локальная сборка без YOUTUBE_API_KEY использует сохранённый каталог.');
+    return;
   }
 
   console.log('');
@@ -250,6 +253,9 @@ async function main() {
     // 4. Fetch video details
     console.log('📊 Загрузка деталей видео...');
     const allVideos = await fetchVideoDetails(allVideoIds);
+    if (!allVideos.length) {
+      throw new Error('YouTube вернул пустой каталог. Данные не перезаписаны.');
+    }
 
     // 5. Map videos to playlists
     console.log('🔗 Привязка видео к плейлистам...');
@@ -277,6 +283,19 @@ async function main() {
     const fs = await import('fs');
     const path = await import('path');
     const dataDir = path.join(process.cwd(), 'src', 'data');
+
+    // Между полными обновлениями не публикуем сайт из-за одних только счётчиков.
+    if (process.env.CATALOG_ONLY === 'true') {
+      const previous: YouTubeVideo[] = JSON.parse(fs.readFileSync(path.join(dataDir, 'videos.json'), 'utf8'));
+      const content = (videos: YouTubeVideo[]) => JSON.stringify(videos, (key, value) =>
+        ['viewCount', 'likeCount', 'commentCount'].includes(key) ? undefined : value
+      );
+      const series = JSON.parse(fs.readFileSync(path.join(dataDir, 'series.json'), 'utf8'));
+      if (content(previous) === content(allVideos) && JSON.stringify(series) === JSON.stringify(playlists)) {
+        console.log('Видео и плейлисты не изменились.');
+        return;
+      }
+    }
 
     fs.writeFileSync(
       path.join(dataDir, 'channel.json'),
@@ -327,4 +346,4 @@ async function main() {
   }
 }
 
-main();
+await main();
