@@ -1,5 +1,38 @@
 [
   {
+    "id": "pXDFYpLS2LA",
+    "title": "Как выбрать ёмкость конденсатора в эмиттерной цепи усилителя?",
+    "description": "Заменили 47 мкФ на 470 мкФ. На частоте 1 кГц размах выходного сигнала вырос всего на 22 мВ. Стоило ли ставить конденсатор побольше? Снизим частоту до 20 Гц и сравним обе осциллограммы.\n\nВ LTspice проверяем каскад с общим эмиттером на 2N3904. Размах сигнала на генераторе во всех опытах один и тот же — 10 мВ.\n\nНа Boosty по подписке доступны пособие с расчётом каскада, 8 моделей LTspice и таблицы результатов. Подписка помогает выпускать «Библиотеку инженера».\nhttps://boosty.to/alchy_channel/posts/eb070659-853b-43d9-b1b9-02b23ed9c501\n\nПолный расчёт усилителя на одном транзисторе\nhttps://youtu.be/Nd-M3_sdEnw\n\n#схемотехника #электроника #LTspice",
+    "publishedAt": "2026-12-30T12:04:43Z",
+    "thumbnails": {
+      "medium": "https://i.ytimg.com/vi/pXDFYpLS2LA/mqdefault.jpg",
+      "high": "https://i.ytimg.com/vi/pXDFYpLS2LA/hqdefault.jpg",
+      "maxres": "https://i.ytimg.com/vi/pXDFYpLS2LA/maxresdefault.jpg"
+    },
+    "duration": "PT2M53S",
+    "viewCount": 14295,
+    "likeCount": 639,
+    "commentCount": 30,
+    "tags": [
+      "эмиттерный конденсатор",
+      "конденсатор в эмиттерной цепи",
+      "каскад с общим эмиттером",
+      "общий эмиттер",
+      "усилитель на одном транзисторе",
+      "2N3904",
+      "LTspice",
+      "отрицательная обратная связь",
+      "коэффициент усиления",
+      "ёмкость конденсатора",
+      "47 мкФ",
+      "470 мкФ",
+      "схемотехника",
+      "электроника",
+      "Библиотека инженера",
+      "ALCHY"
+    ]
+  },
+  {
     "id": "Nd-M3_sdEnw",
     "title": "Усилитель на одном транзисторе. С чего начать и что считать?",
     "description": "На выходе усилителя 43 мВ от пика до пика. Подключаем конденсатор параллельно эмиттерному резистору — получаем 2 В. На генераторе по-прежнему 10 мВ. Куда подключить второй щуп осциллографа, чтобы понять, что изменилось?\n\nХотите повторить опыт с 2N3904? Номиналы есть ниже. На Boosty я выложил 8 готовых моделей LTspice, таблицы CSV и пособие на 20 страницах с пошаговым расчётом каскада. Доступ по подписке от 199 ₽ в месяц.\nhttps://boosty.to/alchy_channel/posts/eb070659-853b-43d9-b1b9-02b23ed9c501\n\nРассчитаем четыре резистора для каскада с общим эмиттером на 2N3904. Выберем рабочую точку, проверим расчёт в LTspice и посмотрим, во что обошлось такое увеличение усиления.\n\n00:00 Как из 43 мВ получились 2 В\n00:40 Рабочая точка и ограничение сигнала\n02:41 Ток покоя и коллекторный резистор\n04:32 Что измеряем между базой и эмиттером\n06:10 Как работает отрицательная обратная связь\n07:03 Два делителя с одинаковым отношением сопротивлений\n08:16 Расчёт делителя в цепи базы\n09:34 Проверка рабочей точки в LTspice\n10:20 Зачем нужны разделительные конденсаторы\n11:45 Второй щуп и разность напряжений на базе и эмиттере\n13:04 Что меняет конденсатор в цепи эмиттера\n14:09 Усиление и гармонические искажения\n\nДля тех, кто захочет повторить расчёт в LTspice\n\nПитание 12 В, транзистор 2N3904.\nОт плюса питания к базе — 51 кОм, от базы к общему проводу — 10 кОм.\nВ коллекторе — 5,6 кОм, в эмиттере — 1,2 кОм.\nВходной и выходной конденсаторы — по 1 мкФ. Параллельно эмиттерному резистору подключаем 47 мкФ.\nНагрузка 100 кОм, выходное сопротивление генератора 50 Ом.\nВходной сигнал — синусоида 1 кГц. В поле Amplitude укажите 5 мВ, это даст размах 10 мВ.\n\n\n\n#Электроника #ОбщийЭмиттер #LTspice",
@@ -10,9 +43,9 @@
       "maxres": "https://i.ytimg.com/vi/Nd-M3_sdEnw/maxresdefault.jpg"
     },
     "duration": "PT14M55S",
-    "viewCount": 4702,
-    "likeCount": 104,
-    "commentCount": 6,
+    "viewCount": 6078,
+    "likeCount": 143,
+    "commentCount": 8,
     "tags": [
       "усилитель на одном транзисторе",
       "каскад с общим эмиттером",
@@ -49,7 +82,7 @@
       "maxres": "https://i.ytimg.com/vi/nZCsmlEl4fM/maxresdefault.jpg"
     },
     "duration": "PT2M44S",
-    "viewCount": 12135,
+    "viewCount": 12176,
     "likeCount": 666,
     "commentCount": 21,
     "tags": [
@@ -81,8 +114,8 @@
       "maxres": "https://i.ytimg.com/vi/R5LmaI6iu6Q/maxresdefault.jpg"
     },
     "duration": "PT2M58S",
-    "viewCount": 34878,
-    "likeCount": 1700,
+    "viewCount": 34889,
+    "likeCount": 1701,
     "commentCount": 79,
     "tags": [
       "EMA",
@@ -120,7 +153,7 @@
       "maxres": "https://i.ytimg.com/vi/pAEOdxPwLVI/maxresdefault.jpg"
     },
     "duration": "PT10M46S",
-    "viewCount": 8069,
+    "viewCount": 8097,
     "likeCount": 473,
     "commentCount": 76,
     "tags": [
@@ -165,8 +198,8 @@
       "maxres": "https://i.ytimg.com/vi/fjaRKd52_vc/maxresdefault.jpg"
     },
     "duration": "PT2M59S",
-    "viewCount": 62788,
-    "likeCount": 2606,
+    "viewCount": 62863,
+    "likeCount": 2609,
     "commentCount": 142,
     "tags": [
       "алиасинг",
@@ -212,7 +245,7 @@
       "maxres": "https://i.ytimg.com/vi/32Zims71ljI/maxresdefault.jpg"
     },
     "duration": "PT3M",
-    "viewCount": 106742,
+    "viewCount": 106755,
     "likeCount": 2981,
     "commentCount": 117,
     "tags": [
@@ -252,7 +285,7 @@
       "maxres": "https://i.ytimg.com/vi/BHzm34h6SE8/maxresdefault.jpg"
     },
     "duration": "PT1M30S",
-    "viewCount": 4121,
+    "viewCount": 4127,
     "likeCount": 53,
     "commentCount": 7,
     "tags": [
@@ -283,7 +316,7 @@
       "maxres": "https://i.ytimg.com/vi/6c8l1NyrnCM/maxresdefault.jpg"
     },
     "duration": "PT14M3S",
-    "viewCount": 3279,
+    "viewCount": 3284,
     "likeCount": 172,
     "commentCount": 86,
     "tags": [
@@ -314,8 +347,8 @@
       "maxres": "https://i.ytimg.com/vi/i5U4lV_T8lA/maxresdefault.jpg"
     },
     "duration": "PT2M59S",
-    "viewCount": 133053,
-    "likeCount": 4356,
+    "viewCount": 133065,
+    "likeCount": 4357,
     "commentCount": 189,
     "tags": [
       "arduino",
@@ -346,7 +379,7 @@
       "maxres": "https://i.ytimg.com/vi/QCKv6HQRd6s/maxresdefault.jpg"
     },
     "duration": "PT10M41S",
-    "viewCount": 5837,
+    "viewCount": 5840,
     "likeCount": 353,
     "commentCount": 28,
     "tags": [],
@@ -364,7 +397,7 @@
       "maxres": "https://i.ytimg.com/vi/jngotwW1M24/maxresdefault.jpg"
     },
     "duration": "PT1M9S",
-    "viewCount": 22992,
+    "viewCount": 22995,
     "likeCount": 871,
     "commentCount": 13,
     "tags": []
@@ -380,7 +413,7 @@
       "maxres": "https://i.ytimg.com/vi/H35X9dkWkww/maxresdefault.jpg"
     },
     "duration": "PT11M32S",
-    "viewCount": 20696,
+    "viewCount": 20702,
     "likeCount": 1053,
     "commentCount": 90,
     "tags": [],
@@ -398,9 +431,9 @@
       "maxres": "https://i.ytimg.com/vi/PAkaTXAyT0w/maxresdefault.jpg"
     },
     "duration": "PT1M25S",
-    "viewCount": 35046,
-    "likeCount": 885,
-    "commentCount": 40,
+    "viewCount": 35103,
+    "likeCount": 889,
+    "commentCount": 41,
     "tags": [
       "mosfet",
       "мосфет",
@@ -436,8 +469,8 @@
       "maxres": "https://i.ytimg.com/vi/nhsDZjDi4mQ/maxresdefault.jpg"
     },
     "duration": "PT10M45S",
-    "viewCount": 16384,
-    "likeCount": 639,
+    "viewCount": 16422,
+    "likeCount": 640,
     "commentCount": 50,
     "tags": [],
     "playlistId": "PLX_FogAQkJshnM8W9vGjaMd0eh47TlQ5H",
@@ -454,7 +487,7 @@
       "maxres": "https://i.ytimg.com/vi/2_Y-I6RUSTE/maxresdefault.jpg"
     },
     "duration": "PT10M21S",
-    "viewCount": 37285,
+    "viewCount": 37314,
     "likeCount": 1694,
     "commentCount": 241,
     "tags": [],
@@ -472,8 +505,8 @@
       "maxres": "https://i.ytimg.com/vi/-wSgm_oHuro/maxresdefault.jpg"
     },
     "duration": "PT1M52S",
-    "viewCount": 204598,
-    "likeCount": 4899,
+    "viewCount": 204704,
+    "likeCount": 4903,
     "commentCount": 162,
     "tags": [
       "биполярный транзистор",
@@ -508,8 +541,8 @@
       "maxres": "https://i.ytimg.com/vi/EGQvO4XyJiE/maxresdefault.jpg"
     },
     "duration": "PT1M13S",
-    "viewCount": 75838,
-    "likeCount": 2419,
+    "viewCount": 75846,
+    "likeCount": 2420,
     "commentCount": 123,
     "tags": [
       "MOSFET",
@@ -533,7 +566,7 @@
       "high": "https://i.ytimg.com/vi/15oR2GwTJMM/hqdefault.jpg"
     },
     "duration": "PT9M9S",
-    "viewCount": 10783,
+    "viewCount": 10800,
     "likeCount": 693,
     "commentCount": 93,
     "tags": [],
@@ -551,7 +584,7 @@
       "maxres": "https://i.ytimg.com/vi/MHQyjHjpFw0/maxresdefault.jpg"
     },
     "duration": "PT59S",
-    "viewCount": 62362,
+    "viewCount": 62370,
     "likeCount": 1328,
     "commentCount": 39,
     "tags": [
@@ -587,7 +620,7 @@
       "maxres": "https://i.ytimg.com/vi/5VJUw4pyL98/maxresdefault.jpg"
     },
     "duration": "PT1M8S",
-    "viewCount": 230070,
+    "viewCount": 230072,
     "likeCount": 4939,
     "commentCount": 160,
     "tags": [
@@ -629,8 +662,8 @@
       "maxres": "https://i.ytimg.com/vi/Weg1OGRXESA/maxresdefault.jpg"
     },
     "duration": "PT1M1S",
-    "viewCount": 150777,
-    "likeCount": 3168,
+    "viewCount": 150781,
+    "likeCount": 3169,
     "commentCount": 113,
     "tags": [
       "биполярный транзистор",
@@ -660,7 +693,7 @@
       "maxres": "https://i.ytimg.com/vi/cEnrgPaGTq0/maxresdefault.jpg"
     },
     "duration": "PT1M8S",
-    "viewCount": 93155,
+    "viewCount": 93166,
     "likeCount": 1848,
     "commentCount": 59,
     "tags": [
@@ -696,7 +729,7 @@
       "maxres": "https://i.ytimg.com/vi/dE9ku55qtqE/maxresdefault.jpg"
     },
     "duration": "PT14M30S",
-    "viewCount": 6525,
+    "viewCount": 6529,
     "likeCount": 558,
     "commentCount": 63,
     "tags": [],
@@ -714,7 +747,7 @@
       "maxres": "https://i.ytimg.com/vi/vQWHMs5QQpw/maxresdefault.jpg"
     },
     "duration": "PT1M8S",
-    "viewCount": 244821,
+    "viewCount": 244837,
     "likeCount": 3511,
     "commentCount": 72,
     "tags": [
@@ -755,7 +788,7 @@
       "maxres": "https://i.ytimg.com/vi/KKRNX9beUm0/maxresdefault.jpg"
     },
     "duration": "PT9M6S",
-    "viewCount": 26510,
+    "viewCount": 26511,
     "likeCount": 559,
     "commentCount": 81,
     "tags": [],
@@ -773,7 +806,7 @@
       "maxres": "https://i.ytimg.com/vi/p-K4IXRTHl0/maxresdefault.jpg"
     },
     "duration": "PT1M",
-    "viewCount": 88283,
+    "viewCount": 88288,
     "likeCount": 1443,
     "commentCount": 50,
     "tags": [
@@ -809,8 +842,8 @@
       "maxres": "https://i.ytimg.com/vi/nFdJW1axKjY/maxresdefault.jpg"
     },
     "duration": "PT1M1S",
-    "viewCount": 41889,
-    "likeCount": 669,
+    "viewCount": 41893,
+    "likeCount": 670,
     "commentCount": 25,
     "tags": [
       "почему греется транзистор",
@@ -845,7 +878,7 @@
       "maxres": "https://i.ytimg.com/vi/Ob13lVU41mA/maxresdefault.jpg"
     },
     "duration": "PT11M31S",
-    "viewCount": 18445,
+    "viewCount": 18453,
     "likeCount": 1000,
     "commentCount": 225,
     "tags": [],
@@ -863,7 +896,7 @@
       "maxres": "https://i.ytimg.com/vi/Qe4N0Lm9tcQ/maxresdefault.jpg"
     },
     "duration": "PT48S",
-    "viewCount": 14567,
+    "viewCount": 14571,
     "likeCount": 331,
     "commentCount": 67,
     "tags": [
@@ -904,7 +937,7 @@
       "maxres": "https://i.ytimg.com/vi/AZrsEkDQP7Y/maxresdefault.jpg"
     },
     "duration": "PT17S",
-    "viewCount": 11612,
+    "viewCount": 11616,
     "likeCount": 191,
     "commentCount": 16,
     "tags": [
@@ -945,7 +978,7 @@
       "maxres": "https://i.ytimg.com/vi/INzs3l3glGg/maxresdefault.jpg"
     },
     "duration": "PT52S",
-    "viewCount": 11279,
+    "viewCount": 11280,
     "likeCount": 227,
     "commentCount": 6,
     "tags": [
@@ -986,7 +1019,7 @@
       "maxres": "https://i.ytimg.com/vi/J5GfMmro6dQ/maxresdefault.jpg"
     },
     "duration": "PT10M57S",
-    "viewCount": 7461,
+    "viewCount": 7462,
     "likeCount": 522,
     "commentCount": 67,
     "tags": [],
@@ -1004,8 +1037,8 @@
       "maxres": "https://i.ytimg.com/vi/3RQqCnE72Wc/maxresdefault.jpg"
     },
     "duration": "PT6M28S",
-    "viewCount": 5785,
-    "likeCount": 427,
+    "viewCount": 5795,
+    "likeCount": 428,
     "commentCount": 43,
     "tags": [
       "электроника",
@@ -1049,7 +1082,7 @@
       "maxres": "https://i.ytimg.com/vi/4wow7071JRw/maxresdefault.jpg"
     },
     "duration": "PT49S",
-    "viewCount": 27377,
+    "viewCount": 27382,
     "likeCount": 640,
     "commentCount": 33,
     "tags": [
@@ -1096,7 +1129,7 @@
       "maxres": "https://i.ytimg.com/vi/DG3BVZCpNVA/maxresdefault.jpg"
     },
     "duration": "PT55S",
-    "viewCount": 26101,
+    "viewCount": 26102,
     "likeCount": 606,
     "commentCount": 21,
     "tags": [
@@ -1142,7 +1175,7 @@
       "high": "https://i.ytimg.com/vi/A1OoWAe3pq0/hqdefault.jpg"
     },
     "duration": "PT11M34S",
-    "viewCount": 19710,
+    "viewCount": 19728,
     "likeCount": 1468,
     "commentCount": 281,
     "tags": [
@@ -1191,7 +1224,7 @@
       "maxres": "https://i.ytimg.com/vi/SFMfhRoqogI/maxresdefault.jpg"
     },
     "duration": "PT53S",
-    "viewCount": 22032,
+    "viewCount": 22033,
     "likeCount": 528,
     "commentCount": 10,
     "tags": [
@@ -1220,7 +1253,7 @@
       "maxres": "https://i.ytimg.com/vi/1m8B8sjYUL4/maxresdefault.jpg"
     },
     "duration": "PT59S",
-    "viewCount": 56408,
+    "viewCount": 56411,
     "likeCount": 1049,
     "commentCount": 17,
     "tags": [
@@ -1249,7 +1282,7 @@
       "maxres": "https://i.ytimg.com/vi/Y2bt6YLlQDw/maxresdefault.jpg"
     },
     "duration": "PT11M22S",
-    "viewCount": 6679,
+    "viewCount": 6682,
     "likeCount": 498,
     "commentCount": 95,
     "tags": [
@@ -1280,7 +1313,7 @@
       "maxres": "https://i.ytimg.com/vi/XDj7Pbtbgb0/maxresdefault.jpg"
     },
     "duration": "PT54S",
-    "viewCount": 246009,
+    "viewCount": 246010,
     "likeCount": 5336,
     "commentCount": 199,
     "tags": [
@@ -1321,7 +1354,7 @@
       "maxres": "https://i.ytimg.com/vi/rtU5jg5-qR0/maxresdefault.jpg"
     },
     "duration": "PT1M12S",
-    "viewCount": 133889,
+    "viewCount": 133893,
     "likeCount": 2598,
     "commentCount": 105,
     "tags": [
@@ -1361,7 +1394,7 @@
       "high": "https://i.ytimg.com/vi/JzSFNS81l9s/hqdefault.jpg"
     },
     "duration": "PT14M59S",
-    "viewCount": 30355,
+    "viewCount": 30372,
     "likeCount": 2484,
     "commentCount": 401,
     "tags": [
@@ -1404,7 +1437,7 @@
       "maxres": "https://i.ytimg.com/vi/4IJ2bHmFS6c/maxresdefault.jpg"
     },
     "duration": "PT36S",
-    "viewCount": 7065,
+    "viewCount": 7068,
     "likeCount": 159,
     "commentCount": 6,
     "tags": [
@@ -1443,8 +1476,8 @@
       "high": "https://i.ytimg.com/vi/uEADsoYJWIY/hqdefault.jpg"
     },
     "duration": "PT13M18S",
-    "viewCount": 28715,
-    "likeCount": 1425,
+    "viewCount": 28728,
+    "likeCount": 1426,
     "commentCount": 257,
     "tags": [
       "LDO",
@@ -1485,7 +1518,7 @@
       "maxres": "https://i.ytimg.com/vi/vr53JZKNiX8/maxresdefault.jpg"
     },
     "duration": "PT1M1S",
-    "viewCount": 6415,
+    "viewCount": 6416,
     "likeCount": 240,
     "commentCount": 12,
     "tags": [
@@ -1523,7 +1556,7 @@
       "maxres": "https://i.ytimg.com/vi/4wqjZsHh3lI/maxresdefault.jpg"
     },
     "duration": "PT13M42S",
-    "viewCount": 20029,
+    "viewCount": 20040,
     "likeCount": 1044,
     "commentCount": 182,
     "tags": [
@@ -1606,7 +1639,7 @@
       "maxres": "https://i.ytimg.com/vi/9VX_MwXWRjs/maxresdefault.jpg"
     },
     "duration": "PT1M11S",
-    "viewCount": 7148,
+    "viewCount": 7149,
     "likeCount": 158,
     "commentCount": 4,
     "tags": [
@@ -1649,7 +1682,7 @@
       "maxres": "https://i.ytimg.com/vi/3N2Q9AeRVpM/maxresdefault.jpg"
     },
     "duration": "PT11M58S",
-    "viewCount": 7021,
+    "viewCount": 7022,
     "likeCount": 383,
     "commentCount": 60,
     "tags": [
@@ -1694,7 +1727,7 @@
       "maxres": "https://i.ytimg.com/vi/JWFyPJxE72M/maxresdefault.jpg"
     },
     "duration": "PT58S",
-    "viewCount": 7833,
+    "viewCount": 7837,
     "likeCount": 197,
     "commentCount": 2,
     "tags": [
@@ -1734,7 +1767,7 @@
       "maxres": "https://i.ytimg.com/vi/RgT22FQmLAY/maxresdefault.jpg"
     },
     "duration": "PT15M37S",
-    "viewCount": 4397,
+    "viewCount": 4401,
     "likeCount": 218,
     "commentCount": 21,
     "tags": [
@@ -1818,7 +1851,7 @@
       "maxres": "https://i.ytimg.com/vi/94uLLZkvk2Q/maxresdefault.jpg"
     },
     "duration": "PT35S",
-    "viewCount": 2963,
+    "viewCount": 2965,
     "likeCount": 26,
     "commentCount": 2,
     "tags": [
@@ -1900,7 +1933,7 @@
       "maxres": "https://i.ytimg.com/vi/-RHa7fe9ciU/maxresdefault.jpg"
     },
     "duration": "PT9M23S",
-    "viewCount": 1377,
+    "viewCount": 1379,
     "likeCount": 65,
     "commentCount": 0,
     "tags": [
@@ -2031,8 +2064,8 @@
       "maxres": "https://i.ytimg.com/vi/vkqWnad-72I/maxresdefault.jpg"
     },
     "duration": "PT6M39S",
-    "viewCount": 1394,
-    "likeCount": 73,
+    "viewCount": 1396,
+    "likeCount": 74,
     "commentCount": 7,
     "tags": [
       "Deeds",
@@ -2081,7 +2114,7 @@
       "maxres": "https://i.ytimg.com/vi/A1a4Xz2nHJ0/maxresdefault.jpg"
     },
     "duration": "PT7M50S",
-    "viewCount": 4119,
+    "viewCount": 4123,
     "likeCount": 264,
     "commentCount": 27,
     "tags": [
@@ -2114,7 +2147,7 @@
       "maxres": "https://i.ytimg.com/vi/2I33fG3H-aY/maxresdefault.jpg"
     },
     "duration": "PT19S",
-    "viewCount": 3177,
+    "viewCount": 3180,
     "likeCount": 47,
     "commentCount": 3,
     "tags": [
@@ -2151,7 +2184,7 @@
       "maxres": "https://i.ytimg.com/vi/iNOxVyl4MWw/maxresdefault.jpg"
     },
     "duration": "PT22S",
-    "viewCount": 3349,
+    "viewCount": 3351,
     "likeCount": 33,
     "commentCount": 4,
     "tags": []
@@ -2167,8 +2200,8 @@
       "maxres": "https://i.ytimg.com/vi/K_LRJmJ9nCk/maxresdefault.jpg"
     },
     "duration": "PT10M4S",
-    "viewCount": 4533,
-    "likeCount": 202,
+    "viewCount": 4535,
+    "likeCount": 203,
     "commentCount": 47,
     "tags": [
       "ПЛК",
@@ -2246,7 +2279,7 @@
       "maxres": "https://i.ytimg.com/vi/SoV4is1h7pY/maxresdefault.jpg"
     },
     "duration": "PT7M44S",
-    "viewCount": 2039,
+    "viewCount": 2040,
     "likeCount": 142,
     "commentCount": 22,
     "tags": [
@@ -2288,7 +2321,7 @@
       "maxres": "https://i.ytimg.com/vi/1eWwpZR-Xtk/maxresdefault.jpg"
     },
     "duration": "PT10M55S",
-    "viewCount": 1820,
+    "viewCount": 1822,
     "likeCount": 89,
     "commentCount": 9,
     "tags": [
@@ -2342,7 +2375,7 @@
       "maxres": "https://i.ytimg.com/vi/hLPR7vmF6NY/maxresdefault.jpg"
     },
     "duration": "PT10M56S",
-    "viewCount": 8878,
+    "viewCount": 8886,
     "likeCount": 388,
     "commentCount": 45,
     "tags": [
@@ -2385,8 +2418,8 @@
       "maxres": "https://i.ytimg.com/vi/pvQ6i8S9p4Q/maxresdefault.jpg"
     },
     "duration": "PT10M46S",
-    "viewCount": 3055,
-    "likeCount": 175,
+    "viewCount": 3057,
+    "likeCount": 176,
     "commentCount": 31,
     "tags": [
       "реле",
@@ -2434,7 +2467,7 @@
       "maxres": "https://i.ytimg.com/vi/QaIzH4idCe4/maxresdefault.jpg"
     },
     "duration": "PT30S",
-    "viewCount": 3044,
+    "viewCount": 3048,
     "likeCount": 28,
     "commentCount": 4,
     "tags": []
@@ -2450,7 +2483,7 @@
       "maxres": "https://i.ytimg.com/vi/GvdebS3QaM8/maxresdefault.jpg"
     },
     "duration": "PT11M19S",
-    "viewCount": 8559,
+    "viewCount": 8567,
     "likeCount": 344,
     "commentCount": 52,
     "tags": [
@@ -2490,7 +2523,7 @@
       "maxres": "https://i.ytimg.com/vi/_s3iabbfcfQ/maxresdefault.jpg"
     },
     "duration": "PT13M57S",
-    "viewCount": 6946,
+    "viewCount": 6951,
     "likeCount": 345,
     "commentCount": 47,
     "tags": [
@@ -2539,7 +2572,7 @@
       "maxres": "https://i.ytimg.com/vi/cyL6ZzqR8lk/maxresdefault.jpg"
     },
     "duration": "PT35S",
-    "viewCount": 1668,
+    "viewCount": 1670,
     "likeCount": 29,
     "commentCount": 2,
     "tags": []
@@ -2555,7 +2588,7 @@
       "maxres": "https://i.ytimg.com/vi/80eXGn2-oZs/maxresdefault.jpg"
     },
     "duration": "PT10M29S",
-    "viewCount": 6152,
+    "viewCount": 6156,
     "likeCount": 334,
     "commentCount": 63,
     "tags": [
@@ -2599,7 +2632,7 @@
       "maxres": "https://i.ytimg.com/vi/rjGxwMe7C8Q/maxresdefault.jpg"
     },
     "duration": "PT30S",
-    "viewCount": 2332,
+    "viewCount": 2335,
     "likeCount": 15,
     "commentCount": 1,
     "tags": [
@@ -2649,7 +2682,7 @@
       "maxres": "https://i.ytimg.com/vi/n4Gwa5wvazs/maxresdefault.jpg"
     },
     "duration": "PT16M13S",
-    "viewCount": 7592,
+    "viewCount": 7594,
     "likeCount": 434,
     "commentCount": 91,
     "tags": [
@@ -2698,7 +2731,7 @@
       "maxres": "https://i.ytimg.com/vi/mhB9qYKqYfE/maxresdefault.jpg"
     },
     "duration": "PT15M",
-    "viewCount": 14989,
+    "viewCount": 14993,
     "likeCount": 698,
     "commentCount": 126,
     "tags": [
@@ -2741,7 +2774,7 @@
       "maxres": "https://i.ytimg.com/vi/tXyZ4qmPtVo/maxresdefault.jpg"
     },
     "duration": "PT1M13S",
-    "viewCount": 2081,
+    "viewCount": 2084,
     "likeCount": 26,
     "commentCount": 4,
     "tags": [
@@ -2778,7 +2811,7 @@
       "maxres": "https://i.ytimg.com/vi/L5JwrCddTpg/maxresdefault.jpg"
     },
     "duration": "PT41S",
-    "viewCount": 2601,
+    "viewCount": 2603,
     "likeCount": 31,
     "commentCount": 1,
     "tags": [
@@ -2816,7 +2849,7 @@
       "maxres": "https://i.ytimg.com/vi/q260HQ8NqF8/maxresdefault.jpg"
     },
     "duration": "PT29S",
-    "viewCount": 2808,
+    "viewCount": 2812,
     "likeCount": 29,
     "commentCount": 3,
     "tags": [
@@ -2856,7 +2889,7 @@
       "maxres": "https://i.ytimg.com/vi/HHrvW_iQ_oY/maxresdefault.jpg"
     },
     "duration": "PT26S",
-    "viewCount": 3520,
+    "viewCount": 3523,
     "likeCount": 27,
     "commentCount": 4,
     "tags": [
@@ -2897,7 +2930,7 @@
       "maxres": "https://i.ytimg.com/vi/ut60REU19Gk/maxresdefault.jpg"
     },
     "duration": "PT10M11S",
-    "viewCount": 26855,
+    "viewCount": 26883,
     "likeCount": 1059,
     "commentCount": 193,
     "tags": [
@@ -2956,7 +2989,7 @@
       "maxres": "https://i.ytimg.com/vi/FIs1T9gQJdY/maxresdefault.jpg"
     },
     "duration": "PT9M51S",
-    "viewCount": 21561,
+    "viewCount": 21563,
     "likeCount": 907,
     "commentCount": 157,
     "tags": [],
@@ -2992,7 +3025,7 @@
       "maxres": "https://i.ytimg.com/vi/lqSSMJyw_3Q/maxresdefault.jpg"
     },
     "duration": "PT11M20S",
-    "viewCount": 3538,
+    "viewCount": 3544,
     "likeCount": 184,
     "commentCount": 23,
     "tags": [],
@@ -3010,7 +3043,7 @@
       "maxres": "https://i.ytimg.com/vi/gVygti_6aoI/maxresdefault.jpg"
     },
     "duration": "PT8M56S",
-    "viewCount": 3077,
+    "viewCount": 3091,
     "likeCount": 18,
     "commentCount": 5,
     "tags": []
