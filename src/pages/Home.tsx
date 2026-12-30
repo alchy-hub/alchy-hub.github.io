@@ -1,3 +1,4 @@
+import { useLayoutEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ChevronRight, ArrowRight, Sparkles, TrendingUp } from 'lucide-react';
@@ -14,6 +15,13 @@ const videos = videosData as Video[];
 const series = seriesData as Series[];
 
 export default function Home() {
+  // The section doesn't exist yet when the browser first resolves a shared URL.
+  useLayoutEffect(() => {
+    if (window.location.hash === '#materials') {
+      document.getElementById('materials')?.scrollIntoView({ behavior: 'instant' });
+    }
+  }, []);
+
   const latestVideos = [...videos].sort(
     (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
   ).slice(0, 6);
