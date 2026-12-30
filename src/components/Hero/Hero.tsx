@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { CirclePlay, Heart, ChevronRight, Zap, BookOpen, Users } from 'lucide-react';
 import channelData from '../../data/channel.json';
+import { boostyProfile } from '../../data/boosty';
 import { formatCount } from '../../utils/format';
 import './Hero.css';
 
@@ -65,7 +66,7 @@ export default function Hero() {
               <ChevronRight size={16} />
             </a>
             <a
-              href="https://boosty.to"
+              href={boostyProfile}
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-secondary btn-lg"
@@ -73,6 +74,10 @@ export default function Hero() {
             >
               <Heart size={18} />
               Поддержать
+            </a>
+            <a href="#materials" className="btn btn-secondary btn-lg">
+              <BookOpen size={18} />
+              Материалы
             </a>
           </motion.div>
 

@@ -6,6 +6,7 @@ import VideoCard from '../components/VideoCard/VideoCard';
 import SeriesCard from '../components/SeriesCard/SeriesCard';
 import videosData from '../data/videos.json';
 import seriesData from '../data/series.json';
+import { boostyCatalog, materials } from '../data/boosty';
 import type { Video, Series } from '../types';
 import './Home.css';
 
@@ -27,6 +28,34 @@ export default function Home() {
   return (
     <div className="home-page">
       <Hero />
+
+      <section className="section materials" id="materials" aria-labelledby="materials-title">
+        <div className="container">
+          <div className="home-section-header">
+            <div>
+              <div className="home-section-label">Библиотека ALCHY на Boosty</div>
+              <h2 className="section-title" id="materials-title">Инженерные материалы</h2>
+            </div>
+            <a className="btn btn-secondary" href={boostyCatalog} target="_blank" rel="noopener noreferrer">
+              Оглавление библиотеки <ChevronRight size={16} />
+            </a>
+          </div>
+          <div className="materials__grid">
+            {materials.map(item => (
+              <a key={item.url} className="glass-card materials__card" href={item.url}
+                target="_blank" rel="noopener noreferrer">
+                <img src={item.cover} alt="" width="576" height="625" loading="lazy" />
+                <div className="materials__body">
+                  <h3>{item.title}</h3>
+                  <p>{item.summary}</p>
+                  <span className="materials__access">{item.access}</span>
+                  <span className="materials__action">{item.action} <ArrowRight size={16} /></span>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* Latest Videos Section */}
       <section className="section" id="latest-videos">

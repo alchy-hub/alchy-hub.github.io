@@ -5,6 +5,7 @@ import {
   ExternalLink, Award, Target, Lightbulb, Home,
 } from 'lucide-react';
 import channelData from '../data/channel.json';
+import { boostyProfile } from '../data/boosty';
 import { formatCount } from '../utils/format';
 import './About.css';
 
@@ -157,7 +158,7 @@ export default function About() {
               <ExternalLink size={16} />
             </a>
             <a
-              href="https://boosty.to"
+              href={boostyProfile}
               target="_blank"
               rel="noopener noreferrer"
               className="about-link glass-card"

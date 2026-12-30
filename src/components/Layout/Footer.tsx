@@ -7,6 +7,7 @@ import {
   ExternalLink,
 } from 'lucide-react';
 import channelData from '../../data/channel.json';
+import { boostyProfile } from '../../data/boosty';
 import logo from '../../assets/logo.png';
 import './Footer.css';
 
@@ -20,7 +21,7 @@ const footerLinks = {
   resources: [
     { label: 'YouTube', href: 'https://www.youtube.com/@ALCHY_CHANNEL', icon: CirclePlay },
     { label: 'GitHub', href: 'https://github.com/alchy-hub/alchy-hub.github.io', icon: Code2 },
-    { label: 'Boosty', href: 'https://boosty.to', icon: Heart },
+    { label: 'Boosty', href: boostyProfile, icon: Heart },
   ],
   topics: [
     'STM32', 'ESP32', 'PCB Design',
